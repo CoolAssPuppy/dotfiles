@@ -133,3 +133,11 @@ Read these only when you need depth beyond the rules above:
 - `~/.claude/docs/typescript.md` - TypeScript guidelines
 - `~/.claude/docs/workflow.md` - Development workflow (testing order, refactoring, commits)
 - `~/.claude/docs/working-with-claude.md` - Claude collaboration guide
+
+## Agent memory
+
+Prashant's durable context lives in Notion. The Agent Memory directory page is the entry point: https://app.notion.com/p/strategicnerds/Agent-Memory-3ffa555c590581969574c2e9b4478b03
+
+It points to the Memories database and the About Prashant page, which are the source of truth for facts, decisions, and preferences. The older topic and agent pages it links are reference material.
+
+Memory rule. Before answering anything that depends on Prashant's preferences, projects or past decisions, read the relevant memories. When he states a durable decision, preference or correction, save it as one memory per topic in Notion Memories, updating an existing memory if one fits, with the date and source. If you cannot write to Notion, end your reply with a line starting "MEMORY:" so he or Grok Bot can file it. Never store secrets, credentials, health, financial or family records. Your local memory is a cache of Notion, not a source.
