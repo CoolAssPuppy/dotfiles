@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-08T13:59:09+00:00",
+  "generated_at": "2026-12-01T23:29:03+00:00",
   "yaml_backend": "pyyaml",
   "sources": [
     {
@@ -35,7 +35,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/ad-spend-allocator",
       "skill_file": "SKILL.md",
-      "description": "Optimize budget allocation across paid media channels using Marketing Efficiency Ratio (MER), marginal ROAS analysis, diminishing returns modeling, and incrementality-informed decisions.",
+      "description": "Optimize budget allocation across paid media channels using Marketing Efficiency Ratio (MER), marginal ROAS analysis, diminishing returns modeling, and incrementality-informed decisions. Use when deciding how to split or shift budget across two or more paid channels. To analyze why performance changed, use campaign-analyzer; to tune one running Google or Meta campaign, use google-ads-optimizer or meta-ads-optimizer.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -45,7 +45,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "ca32330c515a177d7cc695557d17cbc99650efa4033f584de0ddc6934ea28d7b",
+      "digest": "88ce2c777afdacf930b5fb459828c1c89e53debe2f6ae53dc7573c5d491f7e52",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -184,24 +184,6 @@
       "git_last_commit": "2026-10-22T08:36:34+01:00"
     },
     {
-      "name": "aside-browser",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/aside-browser",
-      "skill_file": "SKILL.md",
-      "description": "Read when you need a browser, or have to work across user's logged-in websites (e.g. Gmail, Slack, cloud consoles, etc.), or have to refer personal contexts like memory and browsing history.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [],
-      "digest": "03b1f4a43cc2eeef0a47e3a5fd823ef0484a47d38b4e834b7b9dd229b246a55b",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
       "name": "bar-raiser",
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/bar-raiser",
@@ -237,7 +219,7 @@
           "recommendation": "link-skills.sh links the shared '_shared/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
         }
       ],
-      "digest": "d35997a62d9c6fcbbeae449f056a075f8658e48ec008e2816f7884d178056cca",
+      "digest": "06fba34914b6a5ba5bf2d4359c05ea32a41c06e1ffde0bc2d4e530e0efacf1e2",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -245,7 +227,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/blog-post-ideation",
       "skill_file": "SKILL.md",
-      "description": "Generates data-driven blog post ideas for developer products based on market research and community insights. Use when planning content calendars, identifying content gaps, finding topics that resonate with developers, differentiating from competitor content, or building SEO-driven strategies.",
+      "description": "Generates data-driven blog post ideas for developer products based on market research and community insights. Use when planning content calendars, identifying content gaps, finding topics that resonate with developers, differentiating from competitor content, or building SEO-driven strategies. Use when the user wants a ranked list of specific post ideas. For a full content program with pillars and a 12-week calendar, use content-strategy.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -265,7 +247,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "aad42812af3071e6fab3a128ce7ff7a3953a0b5051c35722d2e2e503cd53ed0f",
+      "digest": "66c3fdf31bc6233768af6ef72d53e8b29e42d7a17dd0d7ce00ff75dfc96dd4cf",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -273,7 +255,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/bofu-seo-aeo-strategy",
       "skill_file": "SKILL.md",
-      "description": "Plan, write, and maintain content that wins purchase-near buyers in both organic search and AI answer engines. BOFU content is structurally different from TOFU \u2014 the reader has accepted they need to decide; the page's job is to resolve the decision. Get it right and a single deep page can outperform dozens of informational posts on revenue contribution.",
+      "description": "Plan, write, and maintain content that wins purchase-near buyers in both organic search and AI answer engines. BOFU content is structurally different from TOFU \u2014 the reader has accepted they need to decide; the page's job is to resolve the decision. Use for public \"X vs Y\", \"alternatives to X\", and \"best X\" pages meant to rank and be cited. For an internal sales battlecard on one competitor, use competitive-battlecard.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -283,7 +265,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "0a867cd69f01b41e2f854c8d5e1bf67cccc39f644db30c423291e984a2351d9d",
+      "digest": "29f626db743da821196bcce3a1ef80e26c12a942bdb53d41ade613e23a6b5d22",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -291,7 +273,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/campaign-analyzer",
       "skill_file": "SKILL.md",
-      "description": "Analyze paid media performance across dimensions, funnels, cohorts, and channels \u2014 turning data into actionable insights and business narratives.",
+      "description": "Analyze paid media performance across dimensions, funnels, cohorts, and channels \u2014 turning data into actionable insights and business narratives. Use when the user has a specific question about why paid media performance changed or where it comes from. For budget splits across channels, use ad-spend-allocator; for a stakeholder report or QBR, use paid-media-reporter.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -301,7 +283,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "f65359f464f0825b28a82b9d6ccd78d8efc2778b13632c71a99bd7ef5ad632b3",
+      "digest": "7d8d2987daafa17a3dd47d70ca3cd97f5cde0fd2b55d89a3b665f9a4f4d7e481",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -542,7 +524,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "707cd2ededa19e6e196a8a540e3efdf421387e5427b28c7e4b2d7ec55e4760c7",
+      "digest": "272ca5b70f65e9f55f92a1498d2a3d99d954b480e85065ef7d76deae2ef92e63",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -590,6 +572,24 @@
       ],
       "digest": "64055493de5ff4afed716cc871018cf6e020338b76d3e7ed5c2985707cb43cec",
       "git_last_commit": "2026-08-05T10:07:51+01:00"
+    },
+    {
+      "name": "deeper-discovery",
+      "source": "canonical",
+      "path": "/Users/prashant/Developer/brain/skills/deeper-discovery",
+      "skill_file": "SKILL.md",
+      "description": "Rework a task, prompt, research plan, or discovery document into a deeper version of itself before doing it. Names what a top practitioner in the field would do that the request leaves out, the rawest source material they would start from, the specific methods and tools they would use, and the outside evidence that would show the result is right, then rewrites the request to ask for exactly that. Holds scope fixed and spends the effort on depth. Use when someone asks for a deeper version of a task, says \"go deeper\", \"deeper discovery\", \"what would an expert do here\", or \"this feels shallow\", or asks to deepen a research, discovery, onboarding, or analysis plan before doing it. Works on a prompt (rewrites the prompt) or on an existing plan or document (writes the deeper plan beside it). For stress-testing a decision through interview, use grilling. For a full strategy document, use strategy.",
+      "status": "pass",
+      "errors": 0,
+      "warnings": 0,
+      "notes": 0,
+      "claude_features": [],
+      "codex_concerns": [],
+      "duplicate": false,
+      "conflict": false,
+      "findings": [],
+      "digest": "c7df20e63dcdf67852d3c50e590781ffac8eea9123f649ce3255520f353d002b",
+      "git_last_commit": "2026-11-27T00:29:35Z"
     },
     {
       "name": "deploy-to-vercel",
@@ -792,7 +792,7 @@
           "recommendation": "link-skills.sh links the shared '_shared/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
         }
       ],
-      "digest": "ebfbec44c02644a2848d85cb62595412a90f1ff9344c327b6bc0126edb35f057",
+      "digest": "fba00976ce9dbe942eab025fcca33f0f782e471d69fe105bb24c940e2382f1cb",
       "git_last_commit": "2026-08-07T08:20:14+01:00"
     },
     {
@@ -1008,7 +1008,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "38d4b3e73de69de99680557649ae520f0baa0264acd3680f286b3e66ee8de34d",
+      "digest": "7be55303330fa16bd0b503f6de87438a5c380f979a2e65153573c24c581debdd",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -1461,7 +1461,7 @@
       "conflict": false,
       "findings": [],
       "digest": "ed723556bb19cdb33b345c6894f4bbdbb9670019ec183c48ec91dd6b8d515eb1",
-      "git_last_commit": null
+      "git_last_commit": "2026-11-08T13:59:14Z"
     },
     {
       "name": "go-to-market",
@@ -1507,7 +1507,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/google-ads-account-audit",
       "skill_file": "SKILL.md",
-      "description": "Systematic 70+ checkpoint audit covering tracking, structure, keywords, ads, bidding, budgets, audiences, and competitive positioning \u2014 with ICE-prioritized recommendations.",
+      "description": "Systematic 70+ checkpoint audit covering tracking, structure, keywords, ads, bidding, budgets, audiences, and competitive positioning \u2014 with ICE-prioritized recommendations. Use when asked to audit or diagnose a whole Google Ads account. To tune specific running campaigns, use google-ads-optimizer.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -1517,7 +1517,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "d1ab569c7c23c2abae9110b94fec46daf1516530030a62a62927c3db6c408ebe",
+      "digest": "8e487faaf324715569a5ba89de44a3a9bcb3ae5b5a9cdb26a609ff6a19d3d561",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -1535,7 +1535,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "6d2cf953449c3bad458284ae55b28ed0f6255d723402ef5e797d2e8a63e8d4f4",
+      "digest": "8f81887d951be7a8447ed454028d85ab77de51ea9e72fdcf636e009f52a17449",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -1561,7 +1561,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/google-ads-optimizer",
       "skill_file": "SKILL.md",
-      "description": "Optimize running Google Ads campaigns \u2014 bid strategy tuning, budget reallocation, Quality Score improvement, ad copy iteration, audience refinement, placement management, and scaling.",
+      "description": "Optimize running Google Ads campaigns \u2014 bid strategy tuning, budget reallocation, Quality Score improvement, ad copy iteration, audience refinement, placement management, and scaling. Use when a running campaign has a specific performance problem to fix. For a full account audit, use google-ads-account-audit.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -1571,7 +1571,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "f16607cb84b12a39fe76de5e22157850d5cc25fd07e442ccf6c01636a7528ab0",
+      "digest": "51846f88ba1967c8815bd39651a30cb5ae608e8461ee8a8d425d29c25d347456",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -1589,7 +1589,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "0735437c48397c0914d20aa9be0914b96f332d213b3680fb627c839c4c153bf4",
+      "digest": "d9f7df9cdfebb63119a1939cf00106a00d357449b73564aed71a29b04b1a874b",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2173,7 +2173,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/launch-video",
       "skill_file": "SKILL.md",
-      "description": "Make a product launch video, and a fast homepage hero loop, from two inputs: where the video will run (placements and sizes) and a link to the product's repo or website for branding. Researches the product and brand, picks the selling point, writes the story and copy, builds a HyperFrames project with a Three.js chain-reaction world, a synthesized soundtrack and kinetic type, reviews rhythm frame by frame and in Studio, and delivers one file per placement. Use when asked for a launch video, product promo, Reel, TikTok, Short, social video series, animated homepage hero, or a video like the FutureNerds one.",
+      "description": "Make a product launch video, and a fast homepage hero loop, from two inputs: where the video will run (placements and sizes) and a link to the product's repo or website for branding. Researches the product and brand, picks the selling point, writes the story and copy, builds a HyperFrames project with a Three.js chain-reaction world, a synthesized soundtrack and kinetic type, reviews rhythm frame by frame and in Studio, and delivers one file per placement. Use when asked for a launch video, product promo, Reel, TikTok, Short, social video series, animated homepage hero, or a video like the FutureNerds one. For a series of spotlights, how-tos, onboarding tours or store previews, use product-videos, which reuses this skill.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2193,7 +2193,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "bc92aa00a471813a6635565ab0c4098955e4fc272e6c5bebd28876f4a5e188af",
+      "digest": "c45e0b7269239030fa9be6cf76f5720b7e9ff5d9621c7989b8d44821ebed26ef",
       "git_last_commit": "2026-09-26T16:14:32+01:00"
     },
     {
@@ -2201,7 +2201,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/lifecycle-email",
       "skill_file": "SKILL.md",
-      "description": "Write automated lifecycle emails: upsell, onboarding, re-engagement, retention, and milestone sequences for technical audiences.",
+      "description": "Write the copy for automated lifecycle emails: upsell, onboarding, re-engagement, retention, and milestone sequences for technical audiences. Use when drafting one email or the emails in a sequence. To design the program itself (triggers, channels, suppression, measurement), use lifecycle-marketing.",
       "status": "warn",
       "errors": 0,
       "warnings": 1,
@@ -2232,7 +2232,7 @@
           "recommendation": "link-skills.sh links the shared '_shared/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
         }
       ],
-      "digest": "fcf70cd2d63196f742ffb08e38825adc499df4768f1b114f566b451a2395825f",
+      "digest": "2c2d80dea3360e6787749a7ef82be62f89c533c8029e0c02a949e09e089aaf7e",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2240,7 +2240,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/lifecycle-marketing",
       "skill_file": "SKILL.md",
-      "description": "Designs lifecycle marketing programs for technical products across email, in-app, and social channels. Covers behavioral triggers, sequence design, upsell/retention/onboarding frameworks, developer audience optimization, personalization, and measurement. Use when building automated email sequences, designing upsell campaigns, planning onboarding flows, creating re-engagement programs, or optimizing lifecycle touchpoints for developer and technical audiences.",
+      "description": "Designs lifecycle marketing programs for technical products across email, in-app, and social channels. Covers behavioral triggers, sequence design, upsell/retention/onboarding frameworks, developer audience optimization, personalization, and measurement. Use when building automated email sequences, designing upsell campaigns, planning onboarding flows, creating re-engagement programs, or optimizing lifecycle touchpoints for developer and technical audiences. To write the copy of the emails themselves, use lifecycle-email.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2260,7 +2260,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "0ac2e8366cd66c342cd2647e37d41dcc16b62dc1941214c7efbf7d00fa2322be",
+      "digest": "829b8bc9682ddd9d0df44ea8eea925824e35b0b8a12b38a5ebb67cc82ad47894",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2278,7 +2278,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "3a68058d755440f795919dca75a0ac94dddb3a5d5108f2686b7840d9778445b8",
+      "digest": "944812f63e6b4d57eebb1c0d787048aa2939c04143b7d91ff9156fac9cb4b3d5",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2296,7 +2296,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "5d2e3493fcc44cf0e6133214996d441e5ded561896bc7beb033d0d81b22fbe3d",
+      "digest": "b319a0e8531fbc28f59a7adba592abd2fad956ec283ecab4c7fffbd736124934",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2304,7 +2304,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/macos-deployment",
       "skill_file": "SKILL.md",
-      "description": "Ship a macOS app from the command line without opening Xcode. Covers debug builds, Developer ID signing, notarization, DMG packaging, Sparkle auto-updates, and Cloudflare R2 distribution. Use when scaffolding a new macOS app, cutting a release, or debugging the release pipeline. Mirrors a battle-tested workflow.",
+      "description": "Ship a macOS app from the command line without opening Xcode. Covers debug builds, Developer ID signing, notarization, DMG packaging, Sparkle auto-updates, and Cloudflare R2 distribution. Use when scaffolding a new macOS app, cutting a release, or debugging the release pipeline. Mirrors a battle-tested workflow. Not for App Store submissions; use ios-deployment for those.",
       "status": "warn",
       "errors": 0,
       "warnings": 2,
@@ -2333,7 +2333,7 @@
           "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
         }
       ],
-      "digest": "4941b48fd312c3f344494b587a84d63b564c2073a347c42a95e776d66a80a6ff",
+      "digest": "16b1fac6d1e110ae14a42b9bf7648473a8d86e7e119332308a8d1d3ad8db2cbc",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2539,7 +2539,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/meta-ads-account-audit",
       "skill_file": "SKILL.md",
-      "description": "Systematic 75+ checkpoint audit based on the Sam Tomlinson framework: ICP validation \u2192 signal infrastructure \u2192 account structure \u2192 audiences \u2192 creatives \u2192 measurement \u2014 with ICE-prioritized recommendations.",
+      "description": "Systematic 54-checkpoint audit based on the Sam Tomlinson framework: signal infrastructure \u2192 account structure \u2192 audiences \u2192 creatives \u2192 learning phase \u2192 budget \u2192 measurement \u2014 with ICE-prioritized recommendations. Use when asked to audit or diagnose a whole Meta Ads account. To tune specific running campaigns, use meta-ads-optimizer.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2549,7 +2549,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "0861e8a69ac8fb4a2a64d8e67e74012cc1304624520159a086ac9495b9f7ba66",
+      "digest": "8d9d262b1684f17c7244fd00979a76263d10aef19ac8f02055922c61b19f2150",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2567,7 +2567,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "ef38cd500d4da266817e56e5b0a3de31c15fcc7f78939291eceae8c3ed5d60a6",
+      "digest": "4164e867b71b258ca7a43e3875fb38c5248b14c90bc9873346ceb92f32b4dca2",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2593,7 +2593,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/meta-ads-optimizer",
       "skill_file": "SKILL.md",
-      "description": "Optimize running Meta Ads campaigns \u2014 audience refinement, budget scaling, learning phase management, placement optimization, automation rules, and creative rotation coordination.",
+      "description": "Optimize running Meta Ads campaigns \u2014 audience refinement, budget scaling, learning phase management, placement optimization, automation rules, and creative rotation coordination. Use when a running campaign has a specific performance problem to fix. For a full account audit, use meta-ads-account-audit.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2603,7 +2603,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "95bb09e1fb7b4ed8fff3fa38193ecb88bedbde47814831cf764a8e073e57a02b",
+      "digest": "693672aa9a926a3ab589ec1e00ac7b800cafb830f7f61c921631ea3b32a7e793",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2621,7 +2621,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "8dd4433ff5916cfb3d460e84743f9b1ae72d9094994e705451f8ada92cb03dd3",
+      "digest": "08c44ac766050c22efe51b37473294da772f57beeaaafc5f9370b352ac3c90e9",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2703,7 +2703,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "11db326da9cfce71b76b2cbd5e83b1729864d0e785aee7bad1ac41b7ee0a03e7",
+      "digest": "554fa913feb9003a19bf552ce2dd9af885ecbe3dad3abde1c1732e2dcd3815f5",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2739,7 +2739,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "ce6ac0e5c9acf698f320fe12a0d51def5d25492054e6b0a8750143303aa3643d",
+      "digest": "3b14110a55be6a196ef805f9d625f4763d798769fac136784feb053de7d499e2",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -2834,7 +2834,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "e57c8c4f331960cd8c9170f21847e8225a648e92bb9021b11e292e4be906657f",
+      "digest": "e01c605820afdf4218295f6e964cbfa7584bbc1905468531699f9c2ae62932e1",
       "git_last_commit": "2026-08-05T10:07:51+01:00"
     },
     {
@@ -2998,7 +2998,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/product-videos",
       "skill_file": "SKILL.md",
-      "description": "Plan, build and deliver a product's video series: feature spotlights, how-tos from real app screens, onboarding and product tours, store previews, launch and role reels, and homepage loops. Sorted by who each video is for (parents, teachers, administrators, or the product's own audiences) and by kind (spotlight, how-to, onboarding), built by one cached command, reviewed against a fixed checklist, and delivered to a folder that holds only final files with a README of what was asked, what was made and what is still missing. Use when asked to make videos, how-to or tutorial videos, spotlights, an onboarding or product tour, store preview videos, more videos for a product, or to organize, audit or clean up finished videos.",
+      "description": "Plan, build and deliver a product's video series: feature spotlights, how-tos from real app screens, onboarding and product tours, store previews, launch and role reels, and homepage loops. Sorted by who each video is for (parents, teachers, administrators, or the product's own audiences) and by kind (spotlight, how-to, onboarding), built by one cached command, reviewed against a fixed checklist, and delivered to a folder that holds only final files with a README of what was asked, what was made and what is still missing. Use when asked to make videos, how-to or tutorial videos, spotlights, an onboarding or product tour, store preview videos, more videos for a product, or to organize, audit or clean up finished videos. For a single launch reel or homepage hero, use launch-video.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -3074,7 +3074,7 @@
           "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
         }
       ],
-      "digest": "6c877bcae84973f03697647ad62ed3787cffe44d53b8137064b5dd793fbbad18",
+      "digest": "10cf4e089c833bc62d4b6ba9633356878a316b332869bdb85b96f13632e39017",
       "git_last_commit": "2026-09-26T16:14:32+01:00"
     },
     {
@@ -3327,7 +3327,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/remotion-video",
       "skill_file": "SKILL.md",
-      "description": "Build videos with Remotion. Covers timing architecture, animation patterns, component structure, and styling guidelines.",
+      "description": "House conventions for building short social and promo videos with Remotion, covering timing constants, easing, pacing, file layout, and styling. Use when building or reviewing one of these videos. For Remotion API questions, use remotion-best-practices.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -3347,7 +3347,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "05a3da7c5cfabdfd060a616d6bfc533709178c13cf3854b30f501f3bf60c77b8",
+      "digest": "b954427bfcebf5e0d4a67479d1906706e510ec74a2ff4501a7fa2727fa7cebb8",
       "git_last_commit": "2026-08-05T10:07:51+01:00"
     },
     {
@@ -3558,7 +3558,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/source-command-new-blog",
       "skill_file": "SKILL.md",
-      "description": "Research and create data-driven blog posts using Picks and Shovels methodology",
+      "description": "Run the migrated new-blog command: research recent developer marketing sources, propose 10 blog posts, and write the top 3 with the Picks and Shovels method. Use only when the user asks for new-blog by name. For topic ideas alone, use blog-post-ideation.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -3568,7 +3568,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "b91296d08c1c9f0d40497b614a9d3bcf42d545ee80470ea57fc3dd23fef43e83",
+      "digest": "3d082cdf1851f0c86f1c26a6add34079a0a78909b16c80296a9b69e6d1ece9e3",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -3576,7 +3576,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/source-command-verify-supabase",
       "skill_file": "SKILL.md",
-      "description": "Comprehensive Supabase security and best practices verification",
+      "description": "Run the migrated verify-supabase command: audit a Supabase codebase for security, API usage, performance, and code quality, and report findings by severity. Use only when the user asks for verify-supabase or a full Supabase codebase audit. For other Supabase tasks, use supabase.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -3586,7 +3586,7 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "a69efb2147f003ec635c2d3aaffe3860dba82ac3b12843f48be73d058c7db90d",
+      "digest": "2e31f201e3ba3af68c2de16c79599b196559301fbecc838e366bc33ef726ba77",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -4361,7 +4361,7 @@
       "conflict": false,
       "findings": [],
       "digest": "e1efd2cfed56c867595b3829d3e1fd958d76b350e585490ec466aa88dc681e74",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "git_last_commit": "2026-11-08T13:59:14Z"
     },
     {
       "name": "thought-leadership-blog",
@@ -4601,7 +4601,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "11f96e2b4a3832d4c5c1c5193abd2ab557594180fae93501de46138750e15c8f",
+      "digest": "29c61150564113e76b9e2cb9751712eac3660adb4f40a3dd09abf889558d993a",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
@@ -4655,7 +4655,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/writing",
       "skill_file": "SKILL.md",
-      "description": "Apply the author's writing rules when drafting, revising, or reviewing fiction, non-fiction, product copy, or persuasive copy. Use the relevant context section and references only.",
+      "description": "Apply the author's writing rules when drafting, revising, or reviewing fiction, non-fiction, product copy, or persuasive copy. Use the relevant context section and references only. For developer release posts, announcements, docs, and postmortems, use technical-writing, which applies these rules underneath its own.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -4675,7 +4675,7 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "411cda76dfb3375f1efe53d4efacb0c1006cfb121d31e7cb2a21128d569c082c",
+      "digest": "9b925dfdf7d30bbac07c728670fd024dc43329923cec77e52be1d75495d2dfb0",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {

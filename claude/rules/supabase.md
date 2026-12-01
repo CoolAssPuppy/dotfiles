@@ -9,6 +9,6 @@
 
 ## Using the database
 
-- Before writing code, always use the MCP Server to understand the schema.
+- In a Supabase project, before writing code that reads or writes the database, check the schema with the Supabase MCP server.
 - Do not hallucinate columns or schema structure that does not exist.
 - If you need to create new tables or columns, ask first. Explain why and ask if that is what I want before you do it.

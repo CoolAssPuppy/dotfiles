@@ -23,8 +23,6 @@
 - Always check if a component can be reused across screens/projects.
 - Minimize tight coupling. Prefer dependency injection and protocols.
 - Never mix UI and business logic in a component.
-- Assume code will need to scale from the beginning.
-- Provide extension points and abstractions early.
 
 ## Avoid anti-patterns
 
@@ -52,7 +50,6 @@
 
 - Always consider the performance impact when adding new dependencies.
 - Use React.memo() for components that receive stable props.
-- Prefer CSS-in-JS solutions that extract styles at build time.
 - Load data at the component level where it's needed, not higher up.
 
 ## Error handling patterns

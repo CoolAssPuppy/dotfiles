@@ -19,8 +19,7 @@ term), circuit (figurative), engine (figurative), spine (figurative), surface
 (figurative), through-line, arc (as a verb), sits on top of, holds / holding
 (figurative), earns / earned (figurative), carries (figurative).
 
-Plus the full banned list in @rules/writing.md. Read that list rather than
-trusting memory.
+Plus the full banned list in @rules/writing.md, which loads with this file.
 
 **His files may use any of these. Mine may not.** His bible, his notes, and his
 drafts have their own vocabulary and it is not mine to strip. Quoting his word
@@ -38,7 +37,7 @@ stop and write the plain sentence instead.
 
 Every content rule (no emoji, no em dashes, sentence case headers, the banned
 phrase list, voice by audience) lives in @rules/writing.md. Use the `/writing`
-skill for any drafting or editing task.
+skill for any prose drafting or editing task.
 
 ## Working efficiently
 
@@ -56,7 +55,7 @@ Use this on every coding session.
 ### Plan first
 - Enter plan mode for any non-trivial task (3+ steps or an architectural decision).
 - Write detailed specs upfront to reduce ambiguity.
-- Write the plan to `tasks/todo.md` as checkable items and check in before implementing.
+- Write the plan to `tasks/todo.md` as checkable items. Check in before implementing when the request leaves the approach open; when the request already decides it, or it is a bug fix, proceed.
 - Mark items complete as you go, give a short summary at each step, and add a review section to `tasks/todo.md` when done.
 - If something goes sideways, stop and re-plan. Don't keep pushing.
 
@@ -69,10 +68,7 @@ Use this on every coding session.
 - Start from the logs, errors, and failing tests, then resolve them. Fix failing CI without being told how.
 
 ### Tests
-- NEVER write unit tests after you write the code.
-- End-to-end tests are the default. Use them to prove features work. Every E2E run must end by producing an artifact (a screenshot, recording, log, or output file) that anyone can check and that the same run reproduces.
-- Isolated tests are only for logic with many cases: parsers, money, dates, permissions, state machines. FIRST write down every way it could fail, THEN write the tests from that list, THEN the code.
-- No coverage targets. Mock only what you do not control, never the project's own code.
+- Follow @rules/testing.md: E2E by default with an artifact, never tests written after the code, isolated tests only for logic with many cases.
 
 ### Verify before done
 - Never mark a task complete without proving it works. Run tests, check logs, demonstrate correctness.
@@ -109,8 +105,8 @@ Use this on every coding session.
 
 ## Commands
 
-- Before making changes, check package.json for existing npm scripts and use them.
-- After code changes, run the repository's test suite including its E2E tests, then `npm run lint`, then `npm run build` before calling the work complete.
+- Before making changes, check the project's scripts (package.json in npm projects) and use them.
+- After code changes, run the repository's test suite including its E2E tests, then its lint and build scripts (`npm run lint`, `npm run build` in npm projects), before calling the work complete.
 
 ## Rules (loaded with this file)
 
@@ -118,7 +114,7 @@ Use this on every coding session.
 - @rules/testing.md - E2E-first testing, isolated tests for logic with many cases
 - @rules/security.md - RLS, auth, data protection, secrets, code security
 - @rules/typescript.md - Strict mode, Vercel build, no `any`, tech stack preferences
-- @rules/git.md - Commit style and .gitignore template
+- @rules/git.md - Commit style and where the .gitignore template lives
 - @rules/supabase.md - Declarative schemas, types, MCP database usage
 - @rules/writing.md - Content generation, voice guidelines, banned phrases
 - @rules/ambition.md - Aim at the outcome, work at expert depth, check outside the model, bring in other fields
@@ -128,6 +124,7 @@ Use this on every coding session.
 
 Read these only when you need depth beyond the rules above:
 
+- `~/.claude/docs/gitignore.md` - Standard .gitignore entries for new projects
 - `~/.claude/docs/testing.md` - Full testing methodology with examples
 - `~/.claude/docs/code-style.md` - Detailed code style guidelines
 - `~/.claude/docs/typescript.md` - TypeScript guidelines
