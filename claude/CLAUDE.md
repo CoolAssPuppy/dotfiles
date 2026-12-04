@@ -87,6 +87,11 @@ Use this on every coding session.
 - Do not manually dispatch or rerun hosted workflows unless the maintainer asks. Read the existing run logs before any remote action.
 - Inspect the repository's workflow triggers before a push when their cost or deployment effect is unclear. Never bypass verification hooks.
 
+### Push discipline
+- Push each branch once per pull request. Batch corrections and follow-up commits into the same PR instead of opening new branches.
+- Do not create separate branches or PRs for bookkeeping commits such as release records; fold them into the release commit or the next feature PR.
+- Every push triggers builds and costs money, so treat each push as a deliberate event.
+
 ### Elegance, balanced
 - For non-trivial changes, pause and ask "is there a more elegant way?"
 - If a fix feels hacky: "Knowing everything I know now, implement the elegant solution."
