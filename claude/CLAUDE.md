@@ -1,12 +1,13 @@
 # Global instructions for Claude Code
 
 The source of truth for the shared rules is `../AGENTS.md` at the repository
-root. `claude/AGENTS.md` is a symlink to it, and `setup.sh` links it into
-`~/.claude/AGENTS.md`, so the import below resolves both here and in
+root. `claude/shared-rules.md` is a symlink to it (named so Codex does not
+load a second AGENTS.md in this directory), and `setup.sh` links it into
+`~/.claude/shared-rules.md`, so the import below resolves both here and in
 `~/.claude/`. This file adds only what is specific to Claude Code: the imports
 Claude Code expands. Edit shared rules in AGENTS.md, not here.
 
-@AGENTS.md
+@shared-rules.md
 
 ## Rules (loaded with this file)
 

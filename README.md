@@ -74,7 +74,7 @@ Configuration for [Claude Code](https://claude.ai/claude-code), Anthropic's AI c
 
 ### Master configuration (AGENTS.md and CLAUDE.md)
 
-`AGENTS.md` at the repository root holds the shared rules for every agent. `claude/CLAUDE.md` imports it (through the `claude/AGENTS.md` symlink) and adds the Claude Code `@rules` imports. Together with the rule files they define coding standards including:
+`AGENTS.md` at the repository root holds the shared rules for every agent. `claude/CLAUDE.md` imports it (through the `claude/shared-rules.md` symlink) and adds the Claude Code `@rules` imports. Together with the rule files they define coding standards including:
 
 - TypeScript/Swift best practices
 - Test-driven development requirements
