@@ -11,7 +11,7 @@
 ## Build and deployment
 
 - **All code must compile successfully in Vercel's build environment.**
-- Never use `any` types. Vercel's TypeScript strict mode will fail the build.
+- Never use `any` types; always provide proper types. Vercel's TypeScript strict mode will fail the build.
 - Always provide explicit types for function parameters and return values.
 - Test that imports resolve correctly and don't reference non-existent files.
 - Ensure all TypeScript errors are resolved before suggesting code is complete.

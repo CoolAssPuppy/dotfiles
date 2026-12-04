@@ -19,6 +19,7 @@ class ClaudeSetup(unittest.TestCase):
             for name in ['agents', 'commands', 'docs', 'rules']:
                 (source / name).mkdir()
             (source / 'CLAUDE.md').write_text('Fixture instructions.\n')
+            (source / 'AGENTS.md').write_text('Shared fixture rules.\n')
             home = root / 'home'
             home.mkdir()
             env = {**os.environ, 'HOME': str(home), 'BRAIN': str(root / 'no-brain')}
@@ -26,6 +27,7 @@ class ClaudeSetup(unittest.TestCase):
                 result = subprocess.run(['bash', str(source / 'setup.sh')], env=env, capture_output=True, text=True)
                 self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
                 self.assertEqual((home / '.claude/CLAUDE.md').read_text(), 'Fixture instructions.\n')
+                self.assertEqual((home / '.claude/AGENTS.md').read_text(), 'Shared fixture rules.\n')
 
 
 if __name__ == '__main__':

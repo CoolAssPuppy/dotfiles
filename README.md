@@ -8,8 +8,9 @@ The Claude files are derived from best practices found on the Internet plus dist
 
 ```
 dotfiles/
+├── AGENTS.md                  # Shared rules for every agent (source of truth)
 ├── claude/                    # Claude Code AI assistant configuration
-│   ├── CLAUDE.md              # Master coding standards and configuration
+│   ├── CLAUDE.md              # Claude Code imports; shared rules come from AGENTS.md
 │   ├── agents/                # Autonomous development agents
 │   ├── commands/              # Slash commands for workflows
 │   ├── docs/                  # Reference documentation
@@ -71,9 +72,9 @@ For the four-app Mac mini setup, follow [Mac mini development setup](machine-set
 
 Configuration for [Claude Code](https://claude.ai/claude-code), Anthropic's AI coding assistant.
 
-### Master configuration (CLAUDE.md)
+### Master configuration (AGENTS.md and CLAUDE.md)
 
-Defines coding standards including:
+`AGENTS.md` at the repository root holds the shared rules for every agent. `claude/CLAUDE.md` imports it (through the `claude/AGENTS.md` symlink) and adds the Claude Code `@rules` imports. Together with the rule files they define coding standards including:
 
 - TypeScript/Swift best practices
 - Test-driven development requirements

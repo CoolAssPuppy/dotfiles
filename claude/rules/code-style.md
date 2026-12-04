@@ -67,7 +67,6 @@
 
 ## "Do not" rules
 
-- Don't use `any` type in TypeScript. Always provide proper types.
 - Never commit console.log statements to production code.
 - Never use `!important` in CSS unless absolutely necessary.
 - Don't modify node_modules or vendor files directly.

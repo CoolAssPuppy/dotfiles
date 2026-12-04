@@ -17,6 +17,7 @@ mkdir -p "$TARGET_DIR"
 # each skill individually into every agent directory, including this repo's
 # claude/skills/. It runs at the end of this script.
 ITEMS=(
+  "AGENTS.md"
   "CLAUDE.md"
   "agents"
   "commands"

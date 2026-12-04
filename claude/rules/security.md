@@ -10,7 +10,6 @@
 
 ## Authentication and authorization
 
-- Always validate user permissions before database operations.
 - Use Supabase's built-in authentication rather than custom auth implementations.
 - Implement proper session management and token validation.
 - Never store sensitive data in client-side storage without encryption.
