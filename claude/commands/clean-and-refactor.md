@@ -20,7 +20,7 @@ Goals for this pass:
 
 After the main cleanup and refactor, go **beyond these requirements**: propose any additional architectural, DX, or testing improvements that would meaningfully increase long-term maintainability and robustness.
 
-When applying naming or structural conventions, **respect the dominant conventions of the existing codebase** even if they differ from your defaults (for example, keep using kebab-case component files in a codebase that already uses them, instead of converting everything to PascalCase).
+When applying naming or structural conventions, **respect the dominant conventions of the existing codebase** even if they differ from your defaults (for example, keep using PascalCase component files in a codebase that already uses them, instead of converting everything to kebab-case).
 
 # Codebase Cleanup and Refactoring Guide
 
@@ -33,9 +33,9 @@ When applying naming or structural conventions, **respect the dominant conventio
 ## Phase 2: File Organization and Naming
 
 ### File Naming Conventions
-- Components: PascalCase (UserProfile.tsx, ErrorBoundary.tsx) for new code, unless the existing codebase clearly standardizes a different pattern (for example, kebab-case component files).
-- Utilities/Hooks: camelCase (useAuth.ts, formatDate.ts)
-- Type files: camelCase with clear purpose (userTypes.ts, apiTypes.ts)
+- Components: kebab-case (user-profile.tsx, error-boundary.tsx) for new code, unless the existing codebase clearly standardizes a different pattern (for example, PascalCase component files). The component itself is still named in PascalCase.
+- Utilities/Hooks: kebab-case (use-auth.ts, format-date.ts)
+- Type files: kebab-case with clear purpose (user-types.ts, api-types.ts)
 - Test files: Match source file with .test.ts or .spec.ts
 - Config files: kebab-case for configs (next-config.js)
 - Feature folders: kebab-case (user-management/, auth-flow/)

@@ -174,7 +174,7 @@ Create a fully automated deployment pipeline that handles everything from build 
      sh("plutil -replace CFBundleShortVersionString -string '#{new_version}' ../#{SCHEME}/Info.plist")
 
      # Commit version bump
-     git_commit(path: ["#{SCHEME}/Info.plist"], message: "Bump version to #{new_version}")
+     git_commit(path: ["#{SCHEME}/Info.plist"], message: "chore: bump version to #{new_version}")
      add_git_tag(tag: "v#{new_version}")
    end
 
@@ -184,7 +184,7 @@ Create a fully automated deployment pipeline that handles everything from build 
      parts = version.split('.').map(&:to_i)
      new_version = "#{parts[0]}.#{parts[1] + 1}.0"
      sh("plutil -replace CFBundleShortVersionString -string '#{new_version}' ../#{SCHEME}/Info.plist")
-     git_commit(path: ["#{SCHEME}/Info.plist"], message: "Bump version to #{new_version}")
+     git_commit(path: ["#{SCHEME}/Info.plist"], message: "chore: bump version to #{new_version}")
      add_git_tag(tag: "v#{new_version}")
    end
 
@@ -194,7 +194,7 @@ Create a fully automated deployment pipeline that handles everything from build 
      parts = version.split('.').map(&:to_i)
      new_version = "#{parts[0] + 1}.0.0"
      sh("plutil -replace CFBundleShortVersionString -string '#{new_version}' ../#{SCHEME}/Info.plist")
-     git_commit(path: ["#{SCHEME}/Info.plist"], message: "Bump version to #{new_version}")
+     git_commit(path: ["#{SCHEME}/Info.plist"], message: "chore: bump version to #{new_version}")
      add_git_tag(tag: "v#{new_version}")
    end
    ```

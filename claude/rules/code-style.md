@@ -2,12 +2,11 @@
 
 ## File and component structure
 
-- Try to keep files under 500 lines.
 - Break apart large files proactively.
 - Use folders and naming conventions for organization.
 - Functions: ideally under 30-40 lines.
 - Classes: ideally under 200 lines (otherwise split).
-- Don't create files larger than 300 lines without explicit justification.
+- Keep files under 300 lines. A larger file needs explicit justification.
 
 ## Object-oriented design
 
@@ -40,8 +39,8 @@
 ## Naming conventions
 
 - Use PascalCase for components and classes.
-- Use camelCase for variables, functions, and file names.
-- Use kebab-case for folder names.
+- Use camelCase for variables and functions.
+- Use kebab-case for file and folder names (`user-profile.tsx`, `format-date.ts`).
 - Prefix boolean variables and functions with `is`, `has`, `can`, or `should`.
 - Use descriptive, intention-revealing names.
 - Avoid generic placeholders like `data`, `info`, `temp`.
