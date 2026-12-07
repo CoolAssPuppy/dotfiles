@@ -31,34 +31,60 @@ def run_script(name, env):
 
 
 class SparkleApps(unittest.TestCase):
-    def test_installs_missing_apps_from_newest_dmg_and_skips_present_ones(self):
-        with tempfile.TemporaryDirectory() as directory:
-            root = pathlib.Path(directory)
-            bin_dir, apps = root / 'bin', root / 'Applications'
-            bin_dir.mkdir()
-            (apps / 'Rex.app').mkdir(parents=True)
-            log = root / 'downloads.log'
-            (root / 'feed.xml').write_text(FEED)
-            make_tool(bin_dir, 'curl', f'''
+    def run_sparkle(self, team='955GSY56UT', gatekeeper_accepts=True, signature_intact=True):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        root = pathlib.Path(directory.name)
+        bin_dir, apps = root / 'bin', root / 'Applications'
+        bin_dir.mkdir()
+        (apps / 'Rex.app').mkdir(parents=True)
+        log = root / 'downloads.log'
+        (root / 'feed.xml').write_text(FEED)
+        make_tool(bin_dir, 'curl', f'''
 out=""; url=""
 while [ $# -gt 0 ]; do case "$1" in -o) out="$2"; shift 2 ;; -*) shift ;; *) url="$1"; shift ;; esac; done
 if [ -n "$out" ]; then echo "$url" >> "{log}"; echo dmg > "$out"; else cat "{root / 'feed.xml'}"; fi''')
-            app_dirs = ' '.join(f'"$mnt/{n}.app"' for n in SPARKLE_APP_NAMES)
-            make_tool(bin_dir, 'hdiutil', f'''
+        app_dirs = ' '.join(f'"$mnt/{n}.app"' for n in SPARKLE_APP_NAMES)
+        make_tool(bin_dir, 'hdiutil', f'''
 if [ "$1" = attach ]; then
   while [ $# -gt 0 ]; do [ "$1" = -mountpoint ] && mnt="$2"; shift; done
   mkdir -p {app_dirs}
 fi''')
-            env = {**os.environ, 'PATH': f'{bin_dir}:/usr/bin:/bin:/usr/sbin:/sbin', 'APPS_DIR': str(apps)}
+        verify = 'exit 0' if signature_intact else 'echo "invalid signature" >&2; exit 1'
+        make_tool(bin_dir, 'codesign', f'if [ "$1" = -dv ]; then echo "TeamIdentifier={team}" >&2; else {verify}; fi')
+        make_tool(bin_dir, 'spctl', 'exit 0' if gatekeeper_accepts else 'echo rejected >&2; exit 3')
+        env = {**os.environ, 'PATH': f'{bin_dir}:/usr/bin:/bin:/usr/sbin:/sbin', 'APPS_DIR': str(apps)}
+        result = run_script('sparkle-apps.sh', env)
+        downloads = log.read_text().splitlines() if log.exists() else []
+        return result, apps, downloads
 
-            result = run_script('sparkle-apps.sh', env)
+    def test_installs_missing_apps_from_newest_dmg_and_skips_present_ones(self):
+        result, apps, downloads = self.run_sparkle()
 
-            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
-            for name in SPARKLE_APP_NAMES:
-                self.assertTrue((apps / f'{name}.app').is_dir(), name)
-            downloads = log.read_text().splitlines()
-            self.assertEqual(len(downloads), 3, 'Rex was present and must not be downloaded')
-            self.assertTrue(all(url.endswith('App-2.10.0.dmg') for url in downloads), downloads)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        for name in SPARKLE_APP_NAMES:
+            self.assertTrue((apps / f'{name}.app').is_dir(), name)
+        self.assertEqual(len(downloads), 3, 'Rex was present and must not be downloaded')
+        self.assertTrue(all(url.endswith('App-2.10.0.dmg') for url in downloads), downloads)
+
+    def test_refuses_app_signed_by_another_developer(self):
+        result, apps, _ = self.run_sparkle(team='EVIL123456')
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((apps / 'Link Opener.app').exists())
+        self.assertIn('EVIL123456', result.stdout + result.stderr)
+
+    def test_refuses_app_with_a_broken_signature(self):
+        result, apps, _ = self.run_sparkle(signature_intact=False)
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((apps / 'Link Opener.app').exists())
+
+    def test_refuses_app_that_gatekeeper_rejects(self):
+        result, apps, _ = self.run_sparkle(gatekeeper_accepts=False)
+
+        self.assertNotEqual(result.returncode, 0)
+        self.assertFalse((apps / 'Link Opener.app').exists())
 
 
 class MacosDefaults(unittest.TestCase):
