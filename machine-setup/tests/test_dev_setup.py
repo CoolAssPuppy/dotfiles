@@ -40,7 +40,11 @@ class SetupContract(unittest.TestCase):
 #!/bin/bash
 case "$1" in
   list) exit 0 ;;
-  create) touch "$ANDROID_HOME/device-created" ;;
+  create)
+    echo "$*" >> "$ANDROID_HOME/created.log"
+    while [ $# -gt 0 ]; do [ "$1" = --name ] && name="$2"; shift; done
+    mkdir -p "$ANDROID_AVD_HOME/$name.avd"
+    printf 'hw.ramSize=1536\nhw.keyboard=no\n' > "$ANDROID_AVD_HOME/$name.avd/config.ini" ;;
 esac
 AVD
     chmod +x "$ANDROID_HOME/cmdline-tools/latest/bin/avdmanager" ;;
@@ -51,11 +55,19 @@ esac""",
                 command.write_text('#!/bin/bash\n' + body + '\n')
                 command.chmod(0o755)
             environment = dict(os.environ, PATH=str(binaries) + ':/usr/bin:/bin',
-                               ANDROID_HOME=str(root / 'sdk'))
+                               ANDROID_HOME=str(root / 'sdk'), ANDROID_AVD_HOME=str(root / 'avd'))
             result = subprocess.run(['bash', str(ROOT / 'setup-mobile.sh')],
                                     env=environment, capture_output=True, text=True)
             self.assertEqual(result.returncode, 0, result.stderr)
-            self.assertTrue((root / 'sdk/device-created').is_file())
+            created = (root / 'sdk/created.log').read_text()
+            for avd in ['Pixel_9_Pro_XL', 'Recto_Pixel', 'Medium_Phone_API_36.1']:
+                self.assertIn('--name ' + avd + ' ', created)
+            self.assertIn('android-36.1;google_apis_playstore;arm64-v8a', created)
+            recto = (root / 'avd/Recto_Pixel.avd/config.ini').read_text().splitlines()
+            self.assertEqual([l for l in recto if l.startswith('hw.ramSize=')], ['hw.ramSize=3072'])
+            self.assertIn('disk.dataPartition.size=16G', recto)
+            self.assertIn('hw.keyboard=yes', recto)
+            self.assertNotIn('hw.keyboard=no', recto)
 
     def test_unknown_setup_option_fails_without_installing(self):
         for name in ['prepare-projects.sh', 'setup-mobile.sh']:

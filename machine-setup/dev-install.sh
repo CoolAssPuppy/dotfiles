@@ -29,7 +29,10 @@ if ! "$SCRIPT_DIR/brew-sync.sh"; then
   exit 1
 fi
 
-mkdir -p "$HOME/.zshrc.d" "$HOME/.nvm" "$HOME/.ssh" "$HOME/.config/zed" "$HOME/.config/ghostty"
+# Rex, Link Opener, Mail Notifier and MeetingNotifier are not in Homebrew.
+"$SCRIPT_DIR/sparkle-apps.sh"
+
+mkdir -p "$HOME/.zshrc.d" "$HOME/.nvm" "$HOME/.ssh" "$HOME/.config/zed" "$HOME/.config/rex"
 
 BACKUP="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
 
@@ -54,10 +57,10 @@ link_all_dotfiles() {
   link_dotfile "$DOTFILES/.gitconfig"               "$HOME/.gitconfig"
   link_dotfile "$DOTFILES/config"                   "$HOME/.ssh/config"
   link_dotfile "$DOTFILES/zed/settings.json"        "$HOME/.config/zed/settings.json"
-  link_dotfile "$DOTFILES/ghostty/config"           "$HOME/.config/ghostty/config"
-  link_dotfile "$DOTFILES/ghostty/ghostty-layout.sh" "$HOME/.config/ghostty/ghostty-layout.sh"
+  link_dotfile "$DOTFILES/rex/init.lua"             "$HOME/.config/rex/init.lua"
+  link_dotfile "$DOTFILES/rex/rex-layout.sh"        "$HOME/.config/rex/rex-layout.sh"
 }
-step "Shell, git, ssh, zed and ghostty dotfiles" link_all_dotfiles
+step "Shell, git, ssh, zed and rex dotfiles" link_all_dotfiles
 
 step "Claude Code config" "$REPO_ROOT/claude/setup.sh"
 
@@ -87,6 +90,8 @@ setup_pnpm() {
 step "pnpm 11.1.0 for project lockfiles" setup_pnpm
 
 step "pipx path" pipx ensurepath
+
+"$SCRIPT_DIR/macos-defaults.sh"
 
 echo
 version "node    " node -v

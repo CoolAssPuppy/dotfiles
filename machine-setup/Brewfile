@@ -46,6 +46,9 @@ brew "swiftlint"
 # Docs
 brew "pandoc"
 
+# macOS settings (macos-defaults.sh)
+brew "dockutil"
+
 # Apps
 cask "codex"
 cask "claude-code"
@@ -53,7 +56,13 @@ cask "cursor"
 cask "android-studio"
 cask "android-commandlinetools"
 cask "tailscale-app"
-cask "ghostty"
+cask "google-chrome"
+cask "google-drive"
+cask "claude"
+cask "chatgpt"
+cask "fluidvoice"
+cask "antigravity"
+cask "notion"
 cask "visual-studio-code"
 cask "zed"
 cask "typora"

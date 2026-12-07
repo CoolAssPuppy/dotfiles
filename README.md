@@ -20,6 +20,9 @@ dotfiles/
     ├── dev-install.sh         # Fresh machine setup script
     ├── dev-update.sh          # Update existing installation
     ├── brew-sync.sh           # Trust taps, install and upgrade from the Brewfile
+    ├── sparkle-apps.sh        # Install Rex and the Strategic Nerds apps from their update feeds
+    ├── macos-defaults.sh      # Dock, Finder, trackpad, region, login items, default browser, power
+    ├── setup-mobile.sh        # Android SDK, emulators and iOS runtime check
     ├── link-codex.sh          # Mirror Claude skills and rules into Codex
     ├── lib.sh                 # Shared status output
     ├── Brewfile               # Homebrew packages, casks, VS Code extensions
@@ -29,7 +32,7 @@ dotfiles/
         ├── .gitconfig         # Git identity, defaults and LFS filters
         ├── config             # SSH config
         ├── zed/               # Zed editor settings
-        └── ghostty/           # Ghostty terminal config and layout script
+        └── rex/               # Rex terminal keybindings and layout script
 ```
 
 `dev-install.sh` symlinks everything in `machine-setup/dotfiles/` into place, backing up
@@ -54,7 +57,21 @@ failing step prints the full error output and stops.
 
 The Brewfile includes development tools, applications, fonts, and VS Code extensions.
 `brew bundle` installs and upgrades everything in it, so the Brewfile is the single
-source of truth for what is on the machine.
+source of truth for what is on the machine. Apps that are not in Homebrew (Rex, Link
+Opener, Mail Notifier, MeetingNotifier) are listed in `sparkle-apps.sh` and update
+themselves after the first install.
+
+`dev-install.sh` ends by running `macos-defaults.sh`, which sets the Dock apps and
+size, Finder view, tap to click, region and clock, login items, Chrome as the default
+browser, and power settings. Chrome asks you to confirm in a dialog, and the power
+settings ask for your admin password. Mac App Store apps such as Pure Paste are
+installed by hand. Run it alone to reapply them. Display resolution is not
+scripted because it depends on the displays attached.
+
+`setup-mobile.sh` installs the Android SDK packages the apps build with (API 35, 36
+and 37, NDK 27.3, CMake 3.22.1) and creates the Pixel_9_Pro_XL, Recto_Pixel and
+Medium_Phone_API_36.1 emulators. It is separate because the Android licenses and
+Xcode setup need your input.
 
 For the four-app Mac mini setup, follow [Mac mini development setup](machine-setup/MAC-MINI.md). It covers Xcode, Android SDKs, accounts, repositories, and release credentials.
 

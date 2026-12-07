@@ -178,9 +178,9 @@ else
 fi
 unset _zcompdump _zcompdump_mtime
 
-# Ghostty: change background color based on working directory
-if [[ "$TERM_PROGRAM" == "ghostty" ]]; then
-  _ghostty_update_bg() {
+# Rex: change background color based on working directory
+if [[ "$TERM_PROGRAM" == "rex" ]]; then
+  _terminal_update_bg() {
     case "$PWD" in
       "$HOME"/Developer/brain|"$HOME"/Developer/brain/*)
         # Warm dark tint for the brain repo
@@ -192,8 +192,8 @@ if [[ "$TERM_PROGRAM" == "ghostty" ]]; then
         ;;
     esac
   }
-  chpwd_functions+=(_ghostty_update_bg)
-  _ghostty_update_bg
+  chpwd_functions+=(_terminal_update_bg)
+  _terminal_update_bg
 fi
 
 # Load private machine-specific configuration
