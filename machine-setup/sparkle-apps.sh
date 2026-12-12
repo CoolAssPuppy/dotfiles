@@ -73,3 +73,5 @@ for entry in "${SPARKLE_APPS[@]}"; do
     step "$name" install_sparkle_app "$name" "$team" "$feed"
   fi
 done
+
+report_failures

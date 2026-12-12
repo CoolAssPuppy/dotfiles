@@ -17,56 +17,86 @@ ok()   { printf '%s%s✓%s %s\n' "$CLEAR_LINE" "$C_GREEN" "$C_RESET" "$1"; }
 fail() { printf '%s%s✗%s %s\n' "$CLEAR_LINE" "$C_RED" "$C_RESET" "$1"; }
 note() { printf '%s%s%s\n' "$C_DIM" "$1" "$C_RESET"; }
 
-# step "Label" cmd...
-# Runs cmd silently. On success prints a green check. On failure prints a red
-# cross, dumps everything cmd wrote to stdout and stderr, and exits.
-step() {
+# Failures from this script and any setup script it runs go into one file, so
+# the script that started the run can list them all at the end. The first
+# script to source this file creates it; child scripts inherit it.
+if [[ -z "${SETUP_FAILURES:-}" ]]; then
+  SETUP_FAILURES="$(mktemp)"
+  export SETUP_FAILURES
+  SETUP_FAILURES_OWNER=$$
+fi
+
+record_failure() { printf '%s\n' "$1" >>"$SETUP_FAILURES"; }
+
+# run_quiet "Label" cmd...
+# Runs cmd silently and prints a green check or a red cross. On failure it
+# prints everything cmd wrote, indented, and returns cmd's exit code.
+run_quiet() {
   local label="$1"; shift
-  local log code
+  local log code=0
   log="$(mktemp)"
 
   printf '%s%s·%s %s' "$CLEAR_LINE" "$C_DIM" "$C_RESET" "$label"
 
-  if "$@" >"$log" 2>&1; then
+  "$@" >"$log" 2>&1 || code=$?
+  if [[ "$code" -eq 0 ]]; then
     ok "$label"
-    rm -f "$log"
-    return 0
   else
-    code=$?
     # A child that read a password (sudo) can leave the tty without newline
     # translation, which prints the error dump as a staircase.
     if [[ -t 1 ]]; then stty sane 2>/dev/null || true; fi
-    fail "$label"
-    printf '\n%s%sFailed: %s (exit %d)%s\n\n' "$C_RED" "$C_BOLD" "$label" "$code" "$C_RESET" >&2
-    cat "$log" >&2
-    printf '\n' >&2
-    rm -f "$log"
+    fail "$label (exit $code)"
+    sed 's/^/    /' "$log" >&2
+  fi
+  rm -f "$log"
+  return "$code"
+}
+
+# step "Label" cmd...
+# A failure is recorded and the run moves on to the next step. A locked-down
+# machine (proxy, certificate inspection, no admin rights) can refuse any one
+# package, and that should not stop the rest of the setup.
+step() {
+  run_quiet "$@" || record_failure "$1"
+  return 0
+}
+
+# required_step "Label" cmd...
+# For the few things every later step depends on. A failure stops the run.
+required_step() {
+  local code=0
+  run_quiet "$@" || code=$?
+  if [[ "$code" -ne 0 ]]; then
+    record_failure "$1"
+    report_failures || true
     exit "$code"
   fi
 }
 
-# soft_step "Label" cmd...
-# Like step, but a failure warns and continues instead of aborting the run.
-# For things that are not worth failing a whole machine setup over.
-soft_step() {
+# run_script "Label" path [args...]
+# Runs another setup script with its output shown. Its own failed steps are
+# already recorded; this records only a crash that stopped it early.
+run_script() {
   local label="$1"; shift
-  local log
-  log="$(mktemp)"
-
-  printf '%s%s·%s %s' "$CLEAR_LINE" "$C_DIM" "$C_RESET" "$label"
-
-  if "$@" >"$log" 2>&1; then
-    ok "$label"
-    rm -f "$log"
-    return 0
-  fi
-
-  if [[ -t 1 ]]; then stty sane 2>/dev/null || true; fi
-  fail "$label"
-  SOFT_FAILURES="${SOFT_FAILURES:-}${SOFT_FAILURES:+, }$label"
-  sed 's/^/    /' "$log" >&2
-  rm -f "$log"
+  "$@" || record_failure "$label (stopped early)"
   return 0
+}
+
+# report_failures
+# In the script that started the run, lists every failed step and exits 1 if
+# there were any. In a child script it does nothing, so the list prints once.
+report_failures() {
+  [[ "${SETUP_FAILURES_OWNER:-}" == "$$" ]] || return 0
+  local code=0
+  if [[ -s "$SETUP_FAILURES" ]]; then
+    echo
+    printf '%s%sThese steps did not complete:%s\n' "$C_RED" "$C_BOLD" "$C_RESET"
+    sed 's/^/  - /' "$SETUP_FAILURES"
+    note "Everything else ran. Fix or skip these, then rerun; finished steps are skipped."
+    code=1
+  fi
+  rm -f "$SETUP_FAILURES"
+  return "$code"
 }
 
 # version "Label" cmd...

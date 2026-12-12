@@ -22,15 +22,14 @@ install_xcode_tools() {
     return 1
   fi
 }
-step "Xcode command line tools" install_xcode_tools
+required_step "Xcode command line tools" install_xcode_tools
 
-if ! "$SCRIPT_DIR/brew-sync.sh"; then
-  fail "Homebrew sync failed. Fix the error above, then re-run."
-  exit 1
-fi
+# Every step below records a failure and moves on, so one package that a
+# locked-down machine refuses does not stop the rest. The list prints at the end.
+run_script "Homebrew sync" "$SCRIPT_DIR/brew-sync.sh"
 
 # Rex, Link Opener, Mail Notifier and MeetingNotifier are not in Homebrew.
-"$SCRIPT_DIR/sparkle-apps.sh"
+run_script "Apps from Sparkle feeds" "$SCRIPT_DIR/sparkle-apps.sh"
 
 mkdir -p "$HOME/.zshrc.d" "$HOME/.nvm" "$HOME/.ssh" "$HOME/.config/zed" "$HOME/.config/rex"
 
@@ -70,6 +69,7 @@ if [[ -d "$BRAIN" ]]; then
   step "Codex mirror" "$SCRIPT_DIR/link-codex.sh"
 else
   fail "Brain repo not found at $BRAIN"
+  record_failure "Brain repo links (repo not found)"
   note "  Clone it beside dotfiles and re-run to link skills and prompts."
 fi
 
@@ -91,7 +91,7 @@ step "pnpm 11.1.0 for project lockfiles" setup_pnpm
 
 step "pipx path" pipx ensurepath
 
-"$SCRIPT_DIR/macos-defaults.sh"
+run_script "macOS settings" "$SCRIPT_DIR/macos-defaults.sh"
 
 echo
 version "node    " node -v
@@ -104,6 +104,8 @@ version "doppler " doppler --version
 version "stripe  " stripe --version
 
 echo
-note "Setup complete. Open a new terminal or run: source ~/.zshrc"
+note "Setup finished. Open a new terminal or run: source ~/.zshrc"
 
 note "Next: run ./machine-setup/setup-mobile.sh and ./machine-setup/prepare-projects.sh after account setup. See machine-setup/MAC-MINI.md."
+
+report_failures

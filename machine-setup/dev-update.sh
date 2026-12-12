@@ -8,7 +8,7 @@ BRAIN="${BRAIN:-$(cd "$REPO_ROOT/.." && pwd)/brain}"
 # shellcheck source=lib.sh
 . "$SCRIPT_DIR/lib.sh"
 
-"$SCRIPT_DIR/brew-sync.sh"
+run_script "Homebrew sync" "$SCRIPT_DIR/brew-sync.sh"
 
 step "Homebrew cleanup" brew cleanup
 
@@ -24,3 +24,5 @@ version "supabase" supabase --version
 version "vercel  " vercel --version
 version "doppler " doppler --version
 version "stripe  " stripe --version
+
+report_failures

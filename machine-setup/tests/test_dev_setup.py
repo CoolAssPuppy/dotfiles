@@ -1,5 +1,6 @@
 """Check the fresh-Mac setup contract without installing tools or touching projects."""
 import os
+import shutil
 import tempfile
 import pathlib
 import subprocess
@@ -68,6 +69,31 @@ esac""",
             self.assertIn('disk.dataPartition.size=16G', recto)
             self.assertIn('hw.keyboard=yes', recto)
             self.assertNotIn('hw.keyboard=no', recto)
+
+    def test_update_lists_packages_that_failed_in_brew_sync_once_at_the_end(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = pathlib.Path(directory)
+            for name in ['dev-update.sh', 'brew-sync.sh', 'lib.sh']:
+                shutil.copy2(ROOT / name, root / name)
+            (root / 'Brewfile').write_text('brew "git-lfs"\nbrew "gh"\n')
+            brew = root / 'brew'
+            brew.write_text('''#!/bin/bash
+case "$*" in
+  "install --formula git-lfs") echo "certificate rejected" >&2; exit 1 ;;
+  *) exit 0 ;;
+esac
+''')
+            brew.chmod(0o755)
+            env = dict(os.environ, PATH=str(root) + ':/usr/bin:/bin:/usr/sbin:/sbin', BRAIN=str(root / 'no-brain'))
+            result = subprocess.run(['bash', str(root / 'dev-update.sh')], env=env, capture_output=True, text=True)
+            output = result.stdout + result.stderr
+
+            self.assertNotEqual(result.returncode, 0)
+            self.assertIn('Homebrew cleanup', output, 'the run must continue past the failed package')
+            self.assertEqual(output.count('did not complete'), 1, output)
+            summary = output[output.index('did not complete'):]
+            self.assertIn('Install git-lfs', summary)
+            self.assertNotIn('Install gh', summary)
 
     def test_unknown_setup_option_fails_without_installing(self):
         for name in ['prepare-projects.sh', 'setup-mobile.sh']:

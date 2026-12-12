@@ -22,15 +22,16 @@ fi
 
 step "Homebrew metadata" brew update
 
-trust_taps() {
-  sed -n 's/^tap "\([^"]*\)".*/\1/p' "$BREWFILE" | while read -r name; do
-    if brew trust --help >/dev/null 2>&1; then
-      brew trust --tap "$name" || return 1
-    fi
-    brew tap "$name" || return 1
-  done
+trust_tap() {
+  if brew trust --help >/dev/null 2>&1; then
+    brew trust --tap "$1" || return 1
+  fi
+  brew tap "$1"
 }
-step "Trust third-party taps" trust_taps
+# A tap that will not load only costs the packages that come from it.
+for t in $(sed -n 's/^tap "\([^"]*\)".*/\1/p' "$BREWFILE"); do
+  step "Tap $t" trust_tap "$t"
+done
 
 entries() { sed -n "s/^$1 \"\([^\"]*\)\".*/\1/p" "$BREWFILE"; }
 
@@ -94,6 +95,7 @@ total=$(( n_formulae + n_casks + n_vscode + n_upgrades ))
 
 if [ "$total" -eq 0 ]; then
   ok "Brewfile is already installed and current"
+  report_failures
   exit 0
 fi
 
@@ -112,15 +114,18 @@ echo
 # middle of an otherwise silent step.
 if [ "$n_casks" -gt 0 ]; then
   note "Installing apps into /Applications needs your admin password."
-  sudo -v
-  while true; do sudo -n true; sleep 60; kill -0 "$$" 2>/dev/null || exit 0; done 2>/dev/null &
-  keepalive=$!
-  trap 'kill "$keepalive" 2>/dev/null || true' EXIT
+  if sudo -v; then
+    while true; do sudo -n true; sleep 60; kill -0 "$$" 2>/dev/null || exit 0; done 2>/dev/null &
+    keepalive=$!
+    trap 'kill "$keepalive" 2>/dev/null || true' EXIT
+  else
+    note "No admin rights. Trying the apps anyway; any that need them will be listed at the end."
+  fi
   echo
 fi
 
 # Names never contain spaces, so plain word splitting keeps these loops in the
-# parent shell, where a failing step can still abort the run.
+# parent shell. A package that fails is listed at the end; the rest still install.
 for f in $new_formulae; do
   step "Install ${f##*/}" brew install --formula "$f"
 done
@@ -138,14 +143,9 @@ if [ "$n_vscode" -gt 0 ]; then
   # and a later install of the same extension dies with ENOTEMPTY on rename.
   find "$HOME/.vscode/extensions" -maxdepth 1 -name '.*-*-*-*-*' -type d -exec rm -rf {} + 2>/dev/null || true
 
-  # An extension that will not install is not worth failing the machine over.
   for e in $new_vscode; do
-    soft_step "Extension $e" code --install-extension "$e"
+    step "Extension $e" code --install-extension "$e"
   done
-
-  if [ -n "${SOFT_FAILURES:-}" ]; then
-    echo
-    fail "Extensions that did not install: $SOFT_FAILURES"
-    note "  Everything else is set up. Retry with: code --install-extension <id>"
-  fi
 fi
+
+report_failures

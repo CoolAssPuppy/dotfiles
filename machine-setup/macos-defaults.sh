@@ -154,12 +154,18 @@ step "Login items" set_login_items
 
 if [[ -d "$APPS_DIR/Google Chrome.app" ]] && ! chrome_is_default_browser; then
   note "Confirm Chrome as the default browser in the dialog that opens."
-  open -a "Google Chrome" --args --make-default-browser
+  open -a "Google Chrome" --args --make-default-browser || record_failure "Default browser"
 fi
 
 note "Power settings need your admin password."
-sudo -v
-step "Power" set_power
+if sudo -v; then
+  step "Power" set_power
+else
+  fail "Power"
+  record_failure "Power (no admin rights)"
+fi
 
 killall Dock Finder SystemUIServer >/dev/null 2>&1 || true
 note "Some trackpad settings take effect after you log out and back in."
+
+report_failures
