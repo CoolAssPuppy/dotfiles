@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-01T23:29:03+00:00",
+  "generated_at": "2026-12-02T07:11:08+00:00",
   "yaml_backend": "pyyaml",
   "sources": [
     {
       "label": "canonical",
       "path": "/Users/prashant/Developer/brain/skills",
-      "skill_count": 161,
+      "skill_count": 146,
       "anomaly_count": 1
     }
   ],
   "totals": {
-    "skills": 161,
-    "unique_names": 161,
+    "skills": 146,
+    "unique_names": 146,
     "duplicate_names": 0,
     "unresolved_conflicts": 0,
     "failing": 0,
-    "warning": 35,
-    "passing": 126,
+    "warning": 28,
+    "passing": 118,
     "anomalies": 1
   },
   "anomalies": [
@@ -46,7 +46,7 @@
       "conflict": false,
       "findings": [],
       "digest": "88ce2c777afdacf930b5fb459828c1c89e53debe2f6ae53dc7573c5d491f7e52",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "ai-search-visibility-aeo-geo-llmo",
@@ -81,8 +81,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "0058036865ecbb864fd0c4132efcc62425355d6e99c7e6ef6a936742d62a5dea",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "26f1367f61573455767f2b2cc1663923f636ad79a0e9e3e5234b80d00861ffbf",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "app-store-screenshots",
@@ -145,8 +145,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "0190417d092a0df447b000154e39733ea6d97efad6d3bec8a6ce3845aeb88914",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "cb864bd97f86d9ca5578274fb77dfc70d9ab278a22e3788b23e0b2d951f4e5b5",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "apple-hig",
@@ -220,7 +220,7 @@
         }
       ],
       "digest": "06fba34914b6a5ba5bf2d4359c05ea32a41c06e1ffde0bc2d4e530e0efacf1e2",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "blog-post-ideation",
@@ -248,7 +248,7 @@
         }
       ],
       "digest": "66c3fdf31bc6233768af6ef72d53e8b29e42d7a17dd0d7ce00ff75dfc96dd4cf",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "bofu-seo-aeo-strategy",
@@ -266,7 +266,7 @@
       "conflict": false,
       "findings": [],
       "digest": "29f626db743da821196bcce3a1ef80e26c12a942bdb53d41ade613e23a6b5d22",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "campaign-analyzer",
@@ -284,7 +284,7 @@
       "conflict": false,
       "findings": [],
       "digest": "7d8d2987daafa17a3dd47d70ca3cd97f5cde0fd2b55d89a3b665f9a4f4d7e481",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "case-study",
@@ -324,34 +324,6 @@
       ],
       "digest": "3a42a2c2e04735c3a607dfa9ab2caadff54b1a6cbfae442e38cdcb5453835e9d",
       "git_last_commit": "2026-09-23T12:48:29+01:00"
-    },
-    {
-      "name": "cmo-coaching",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/cmo-coaching",
-      "skill_file": "SKILL.md",
-      "description": "Generate a CMO coaching report from the user's Slack, Linear, and Notion activity. Use when the user asks for feedback on executive presence, judgment, leadership awareness, or operating habits, then save the report to personal Notion.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 1,
-      "claude_features": [
-        "user-invocable"
-      ],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "claude-only-frontmatter",
-          "message": "frontmatter key 'user-invocable' is Claude-specific. Codex has no /slash invocation registry; the flag is inert.",
-          "feature": "user-invocable",
-          "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
-        }
-      ],
-      "digest": "642eb4dca50eb832e688ff8c7e0f6bfcd16b15b3f58ffa0b3a728bb819ac9753",
-      "git_last_commit": "2026-09-12T09:18:49+01:00"
     },
     {
       "name": "coloring-book",
@@ -450,8 +422,8 @@
           "target": "/connect/embedded-appearance-options"
         }
       ],
-      "digest": "e1ca5e07d5e287ba811fcfac7573a6f53729e5f1becbceeb8852e5062834d726",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "dc219e9367f4a1c738cf739931f99ea6021cc32557c0ea25a3b3db024f5cda5a",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "content-strategy",
@@ -525,7 +497,7 @@
         }
       ],
       "digest": "272ca5b70f65e9f55f92a1498d2a3d99d954b480e85065ef7d76deae2ef92e63",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "data-storytelling",
@@ -589,7 +561,7 @@
       "conflict": false,
       "findings": [],
       "digest": "c7df20e63dcdf67852d3c50e590781ffac8eea9123f649ce3255520f353d002b",
-      "git_last_commit": "2026-11-27T00:29:35Z"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "deploy-to-vercel",
@@ -606,8 +578,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "22f11cf8052c20a0fbcd0624b44a64dca8a0f629e736dec6cf7901679a63684f",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
+      "digest": "a024eac409b1bb2e072a19e7e0d7f194ac5482c87fb1a2ad6f62d041b454040c",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "developer-persona",
@@ -793,7 +765,7 @@
         }
       ],
       "digest": "fba00976ce9dbe942eab025fcca33f0f782e471d69fe105bb24c940e2382f1cb",
-      "git_last_commit": "2026-08-07T08:20:14+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "finance-copy-trading",
@@ -1009,7 +981,7 @@
         }
       ],
       "digest": "7be55303330fa16bd0b503f6de87438a5c380f979a2e65153573c24c581debdd",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "finance-momentum-breakout",
@@ -1314,8 +1286,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "465d087c41768e4f14ed640dd049036009f613feb55baaa5831b68b33178f9d2",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "06efa7916c6c6996b5a8162d1ce1be7b3006f1de0c0a372aa065a57b19a0de7d",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "find-skills",
@@ -1388,34 +1360,6 @@
       "findings": [],
       "digest": "e8690dc2925a39be8d55bf958fa38d1230bfa2023a0ed8fe055d7ac700c6cfee",
       "git_last_commit": "2026-10-22T22:25:07+01:00"
-    },
-    {
-      "name": "general-video",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/general-video",
-      "skill_file": "SKILL.md",
-      "description": "Author or edit a custom HyperFrames composition when no specialized workflow fits, or when BRIEF.md sets flow: companion. Use for longer or multi-scene pieces, brand and sizzle reels, montages, static loops, static title cards, footage remixes, and freeform builds. Use motion-graphics instead for a short unnarrated motion-first unit, including an animated title. Route fresh creation through hyperframes before using this skill.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 1,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "scripts/lib/frame-packets-core.mjs:163 contains a system absolute path '/private/tmp'",
-          "document": "scripts/lib/frame-packets-core.mjs",
-          "line": 163,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "e45f4744d068ed128d355f2e81f50a381ff68cefa864f1009b5c64ac788b3f7b",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
     },
     {
       "name": "generate-ranking-video",
@@ -1518,7 +1462,7 @@
       "conflict": false,
       "findings": [],
       "digest": "8e487faaf324715569a5ba89de44a3a9bcb3ae5b5a9cdb26a609ff6a19d3d561",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "google-ads-campaign-builder",
@@ -1536,7 +1480,7 @@
       "conflict": false,
       "findings": [],
       "digest": "8f81887d951be7a8447ed454028d85ab77de51ea9e72fdcf636e009f52a17449",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "google-ads-keyword-engine",
@@ -1572,7 +1516,7 @@
       "conflict": false,
       "findings": [],
       "digest": "51846f88ba1967c8815bd39651a30cb5ae608e8461ee8a8d425d29c25d347456",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "google-ads-scripts",
@@ -1590,7 +1534,7 @@
       "conflict": false,
       "findings": [],
       "digest": "d9f7df9cdfebb63119a1939cf00106a00d357449b73564aed71a29b04b1a874b",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "google-merchant-center",
@@ -1685,390 +1629,6 @@
       "git_last_commit": "2026-09-23T12:48:29+01:00"
     },
     {
-      "name": "humanize",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/humanize",
-      "skill_file": "SKILL.md",
-      "description": "Remove signs of AI-generated writing from text. Use when editing or reviewing\ntext to make it sound more natural and human-written. Based on Wikipedia's\ncomprehensive \"Signs of AI writing\" guide. Detects and fixes patterns including:\ninflated symbolism, promotional language, superficial -ing analyses, vague\nattributions, em dash overuse, rule of three, AI vocabulary words, negative\nparallelisms, and excessive conjunctive phrases.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 2,
-      "claude_features": [
-        "allowed-tools",
-        "user-invocable"
-      ],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "claude-only-frontmatter",
-          "message": "frontmatter key 'allowed-tools' is Claude-specific. Codex ignores per-skill tool allowlists; the skill runs with the session's tools instead of the narrower set.",
-          "feature": "allowed-tools",
-          "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
-        },
-        {
-          "severity": "info",
-          "code": "claude-only-frontmatter",
-          "message": "frontmatter key 'user-invocable' is Claude-specific. Codex has no /slash invocation registry; the flag is inert.",
-          "feature": "user-invocable",
-          "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
-        }
-      ],
-      "digest": "0a2f4c7692ee7ad24a1f3c878c7d64fb86f254554dcc69b423978725b5ad56cf",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
-    },
-    {
-      "name": "hyperframes",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes",
-      "skill_file": "SKILL.md",
-      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 2,
-      "notes": 1,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "references/captions.md: names `assets/transcript.json` under the shipped 'assets/' directory, but no such file is present",
-          "document": "references/captions.md",
-          "target": "assets/transcript.json",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "scripts/locate.mjs:57 contains a system absolute path '/tmp/locate-font.ttf'",
-          "document": "scripts/locate.mjs",
-          "line": 57,
-          "path": "/tmp/locate-font.ttf",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "scripts/lib/main-module.mjs:5 contains a system absolute path '/private/tmp'",
-          "document": "scripts/lib/main-module.mjs",
-          "line": 5,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "37e22f208e4017b084c002031391418ebf5c444f37146614ba1f6ff1739787f9",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
-    },
-    {
-      "name": "hyperframes-animation",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-animation",
-      "skill_file": "SKILL.md",
-      "description": "All animation knowledge for HyperFrames \u2014 atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or animation task: pick 2-4 rules and compose, or load a blueprint, or look up runtime-specific API (e.g. GSAP eases / Lottie player / Three.js mixer). Also covers auditing an existing composition's choreography (animation map) and 24 named text-animation effects. HyperFrames-native: single paused timeline, seek-safe, deterministic.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 3,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "adapters/animate-text.md: names `references/motion-principles.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "adapters/animate-text.md",
-          "target": "references/motion-principles.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "adapters/animate-text.md: names `references/beat-direction.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "adapters/animate-text.md",
-          "target": "references/beat-direction.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "rules/sine-wave-loop.md: names `references/motion-language.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "rules/sine-wave-loop.md",
-          "target": "references/motion-language.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        }
-      ],
-      "digest": "fa5032f5b474eaf633d83c6923ca531fe096f40d134009594a5c8497baf28b4c",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "hyperframes-audio",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-audio",
-      "skill_file": "SKILL.md",
-      "description": "Use when audio already placed in a HyperFrames composition needs to be mixed: fade-in/fade-out, crossfade, track gain or volume, volume automation, ducking, a music bed that fights a voiceover (voiceover carve), effects on a track (EQ, compressor, limiter, gate, saturation, delay, reverb, chorus, phaser, bitcrush), automation envelopes drawn on a track's volume or any effect parameter, or one submix bus carrying a chain, a fader and an automation clock for several tracks at once (`<hf-audio-group>`). Don't use for sourcing or generating audio \u2014 finding BGM, SFX, or making a voiceover is `/media-use`. Don't use for clip timing or track layout, which is `/hyperframes-core`.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 2,
-      "notes": 1,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "SKILL.md: names `references/creator-editing-recipes.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "SKILL.md",
-          "target": "references/creator-editing-recipes.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "scripts/carve.mjs:558 contains a system absolute path '/private/tmp'",
-          "document": "scripts/carve.mjs",
-          "line": 558,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "scripts/carve.test.mjs:185 contains a system absolute path '/private/tmp'",
-          "document": "scripts/carve.test.mjs",
-          "line": 185,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "020aac44feccf5a3cc38791860b9619d90622a7a4507dded728ece5d4824ae7e",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "hyperframes-cli",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-cli",
-      "skill_file": "SKILL.md",
-      "description": "The HyperFrames CLI by job - scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, publish, project history - plus reading its JSON and recovering from build or render failures.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 5,
-      "notes": 1,
-      "claude_features": [],
-      "codex_concerns": [
-        "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked",
-        "references/cloud.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked",
-        "references/cloudrun.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked",
-        "references/lambda.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked"
-      ],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked",
-          "document": "SKILL.md",
-          "target": "../hyperframes/references/plugin-installation.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "references/beats.md: names `references/film.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "references/beats.md",
-          "target": "references/film.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "references/cloud.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked",
-          "document": "references/cloud.md",
-          "target": "../../hyperframes/references/format.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/format.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "references/cloudrun.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked",
-          "document": "references/cloudrun.md",
-          "target": "../../hyperframes/references/format.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/format.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "references/lambda.md: link '../../hyperframes/references/format.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/format.md; it does not follow the skill when symlinked",
-          "document": "references/lambda.md",
-          "target": "../../hyperframes/references/format.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/format.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "references/preview-render.md:92 contains a system absolute path '/tmp/hf-profile'",
-          "document": "references/preview-render.md",
-          "line": 92,
-          "path": "/tmp/hf-profile",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "f396f70efb4dd0feee441ef579ae80e11fb2625eb8b707d4c2b962e56023a214",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
-    },
-    {
-      "name": "hyperframes-core",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-core",
-      "skill_file": "SKILL.md",
-      "description": "The HyperFrames composition contract \u2014 build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [],
-      "digest": "18315df8e81b41f686c468512cb63587f915c5bfa68670eb4e5c1aeba051b5ed",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "hyperframes-creative",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-creative",
-      "skill_file": "SKILL.md",
-      "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use `hyperframes-animation`.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 2,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "references/typography.md:81 contains a system absolute path '/tmp/gfonts.json'",
-          "document": "references/typography.md",
-          "line": 81,
-          "path": "/tmp/gfonts.json",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "references/typography.md:81 contains a system absolute path '/tmp/fontquery.py'",
-          "document": "references/typography.md",
-          "line": 81,
-          "path": "/tmp/fontquery.py",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "2506ec21a6c5782a3949da28a6abaa36241723dcdfd4ddf01642e0581a6669f0",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "hyperframes-keyframes",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-keyframes",
-      "skill_file": "SKILL.md",
-      "description": "Use when a HyperFrames composition needs a punch-in, punch-out, zoom, reframe, Ken Burns treatment, camera move, visual match/whip handoff, or other seek-safe 2D/3D keyframes; also for GSAP, CSS keyframes, Anime.js, WAAPI, FLIP, paths, masks, SVG morph/draw, text trails, 3D depth, or `hyperframes keyframes` diagnostics. Don't use for broad scene strategy, brand design, media sourcing, captions, or general video planning.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 1,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "SKILL.md: names `references/creator-editing-recipes.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "SKILL.md",
-          "target": "references/creator-editing-recipes.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        }
-      ],
-      "digest": "5b82c28ec508cb50839eccfc0f33d627eee75836fa6b5284cc179518c139777e",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "hyperframes-registry",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-registry",
-      "skill_file": "SKILL.md",
-      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 1,
-      "notes": 1,
-      "claude_features": [],
-      "codex_concerns": [
-        "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked"
-      ],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked",
-          "document": "SKILL.md",
-          "target": "../hyperframes/references/plugin-installation.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "references/discovery.md: names `references/runtimes.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "references/discovery.md",
-          "target": "references/runtimes.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        }
-      ],
-      "digest": "76f10d4784002e6d9e0d24aaaff9fb3bf4ceb79eb7a14cec99d1c1b4d7512736",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
-    },
-    {
-      "name": "hyperframes-studio",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/hyperframes-studio",
-      "skill_file": "SKILL.md",
-      "description": "Use when building or editing a HyperFrames project that people open in Studio: how the timeline should be laid out so it reads well (one caption track, one element kind per track, every scene a sub-composition) and where captions and key content may sit (safe zones). Don't use for how to perform an individual edit (split, trim, retime, volume, copy, swap): that is `creator-editing-recipes.md` in `/hyperframes-core`.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [],
-      "digest": "c5465f4276cc293d893334e664802bdbdc20cc57c801e1efab07c223e37d8dba",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
       "name": "impeccable",
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/impeccable",
@@ -2083,8 +1643,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "dd68268956ea28aac560a7e7fe2f7b1cda7f5cfa331eacfcfac0f3b3cee952bc",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "8bb126a8a66dae19208920389b41c5597dc660efe8cab21ad441c8800728bcae",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "improve-animations",
@@ -2101,8 +1661,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "524ea241e41d58bbdd8e288700fe24f5725e2a2f3ae7186ad7cebf9055058356",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "0ceb25784b6660c280a59dea039d9b5d56eb7dc54804dc1b6a908e47a9923f16",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "ios-app-intents",
@@ -2193,8 +1753,8 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "c45e0b7269239030fa9be6cf76f5720b7e9ff5d9621c7989b8d44821ebed26ef",
-      "git_last_commit": "2026-09-26T16:14:32+01:00"
+      "digest": "0330bb8d24ef3cf1d291bd307e1835b58068b99a470cef36a84939c084fcb22e",
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "lifecycle-email",
@@ -2233,7 +1793,7 @@
         }
       ],
       "digest": "2c2d80dea3360e6787749a7ef82be62f89c533c8029e0c02a949e09e089aaf7e",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "lifecycle-marketing",
@@ -2261,7 +1821,7 @@
         }
       ],
       "digest": "829b8bc9682ddd9d0df44ea8eea925824e35b0b8a12b38a5ebb67cc82ad47894",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "link-building-digital-pr",
@@ -2279,7 +1839,7 @@
       "conflict": false,
       "findings": [],
       "digest": "944812f63e6b4d57eebb1c0d787048aa2939c04143b7d91ff9156fac9cb4b3d5",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "local-seo-google-business-profile",
@@ -2297,7 +1857,7 @@
       "conflict": false,
       "findings": [],
       "digest": "b319a0e8531fbc28f59a7adba592abd2fad956ec283ecab4c7fffbd736124934",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "macos-deployment",
@@ -2334,205 +1894,7 @@
         }
       ],
       "digest": "16b1fac6d1e110ae14a42b9bf7648473a8d86e7e119332308a8d1d3ad8db2cbc",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
-    },
-    {
-      "name": "media-use",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/media-use",
-      "skill_file": "SKILL.md",
-      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.",
-      "status": "warn",
-      "errors": 0,
-      "warnings": 9,
-      "notes": 12,
-      "claude_features": [],
-      "codex_concerns": [
-        "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked"
-      ],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "warn",
-          "code": "reference-escapes-skill",
-          "message": "SKILL.md: link '../hyperframes/references/plugin-installation.md' resolves outside the skill directory to /Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md; it does not follow the skill when symlinked",
-          "document": "SKILL.md",
-          "target": "../hyperframes/references/plugin-installation.md",
-          "resolved": "/Users/prashant/Developer/brain/skills/hyperframes/references/plugin-installation.md",
-          "recommendation": "link-skills.sh links the shared 'references/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/bgm.md: names `scripts/audio.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/bgm.md",
-          "target": "scripts/audio.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/bgm.md: names `scripts/lib/bgm.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/bgm.md",
-          "target": "scripts/lib/bgm.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/bgm.md: names `scripts/lyria-recipe.py` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/bgm.md",
-          "target": "scripts/lyria-recipe.py",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/bgm.md: names `scripts/wait-bgm.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/bgm.md",
-          "target": "scripts/wait-bgm.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/sfx.md: names `scripts/audio.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/sfx.md",
-          "target": "scripts/audio.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/sfx.md: names `scripts/lib/sfx.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/sfx.md",
-          "target": "scripts/lib/sfx.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/tts.md: names `scripts/heygen-tts.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/tts.md",
-          "target": "scripts/heygen-tts.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/tts.md: names `scripts/heygen-voice.mjs` under the shipped 'scripts/' directory, but no such file is present",
-          "document": "audio/references/tts.md",
-          "target": "scripts/heygen-voice.mjs",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/captions/motion.md: names `references/runtimes.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "audio/references/captions/motion.md",
-          "target": "references/runtimes.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/captions/motion.md: names `references/motion.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "audio/references/captions/motion.md",
-          "target": "references/motion.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "audio/references/captions/motion.md: names `references/captions.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "audio/references/captions/motion.md",
-          "target": "references/captions.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "references/operations.md: names `references/format.md` under the shipped 'references/' directory, but no such file is present",
-          "document": "references/operations.md",
-          "target": "references/format.md",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/carve.test.mjs:185 contains a system absolute path '/private/tmp'",
-          "document": "audio/scripts/carve.test.mjs",
-          "line": 185,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/main-module.mjs:5 contains a system absolute path '/private/tmp'",
-          "document": "audio/scripts/lib/main-module.mjs",
-          "line": 5,
-          "path": "/private/tmp",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/python.test.mjs:64 contains a system absolute path '/home/u/.venvs/hf/bin/python'",
-          "document": "audio/scripts/lib/python.test.mjs",
-          "line": 64,
-          "path": "/home/u/.venvs/hf/bin/python",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/tts.spawn.test.mjs:27 contains a system absolute path '/opt/node/lib/node_modules/npm/bin/npm-cli.js'",
-          "document": "audio/scripts/lib/tts.spawn.test.mjs",
-          "line": 27,
-          "path": "/opt/node/lib/node_modules/npm/bin/npm-cli.js",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/tts.spawn.test.mjs:28 contains a system absolute path '/opt/node/bin/node'",
-          "document": "audio/scripts/lib/tts.spawn.test.mjs",
-          "line": 28,
-          "path": "/opt/node/bin/node",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/tts.spawn.test.mjs:30 contains a system absolute path '/opt/node/lib/node_modules/npm/bin/npx-cli.js'",
-          "document": "audio/scripts/lib/tts.spawn.test.mjs",
-          "line": 30,
-          "path": "/opt/node/lib/node_modules/npm/bin/npx-cli.js",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/tts.test.mjs:108 contains a system absolute path '/tmp/x.wav'",
-          "document": "audio/scripts/lib/tts.test.mjs",
-          "line": 108,
-          "path": "/tmp/x.wav",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        },
-        {
-          "severity": "warn",
-          "code": "absolute-path",
-          "message": "audio/scripts/lib/tts.test.mjs:163 contains a system absolute path '/tmp/none.wav'",
-          "document": "audio/scripts/lib/tts.test.mjs",
-          "line": 163,
-          "path": "/tmp/none.wav",
-          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
-        }
-      ],
-      "digest": "8661f86bb9635da9a3ee20dfe94ac70eef09e0ffdd0c80c3fa90a4c0c696183d",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "meta-ads-account-audit",
@@ -2550,7 +1912,7 @@
       "conflict": false,
       "findings": [],
       "digest": "8d9d262b1684f17c7244fd00979a76263d10aef19ac8f02055922c61b19f2150",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "meta-ads-campaign-builder",
@@ -2568,7 +1930,7 @@
       "conflict": false,
       "findings": [],
       "digest": "4164e867b71b258ca7a43e3875fb38c5248b14c90bc9873346ceb92f32b4dca2",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "meta-ads-creative-engine",
@@ -2604,7 +1966,7 @@
       "conflict": false,
       "findings": [],
       "digest": "693672aa9a926a3ab589ec1e00ac7b800cafb830f7f61c921631ea3b32a7e793",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "meta-ads-tracking-setup",
@@ -2622,14 +1984,14 @@
       "conflict": false,
       "findings": [],
       "digest": "08c44ac766050c22efe51b37473294da772f57beeaaafc5f9370b352ac3c90e9",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "neon",
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/neon",
       "skill_file": "SKILL.md",
-      "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, or a no-signup database.",
+      "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2639,15 +2001,15 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "56ba63b98c24fbf2402d6a2a0ff09435394a89b9493925bae8cfd27f7839b551",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "fb21197ba30b10f52fb223dd64862d02e39197ad40c8773ee328888aa41cfa88",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "neon-postgres",
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/neon-postgres",
       "skill_file": "SKILL.md",
-      "description": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching, autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neondatabase/neon-js\", \"neon inspect db\", \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
+      "description": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (including schema-only, reset-from-parent, and branch-per-PR workflows), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", high database bills, network transfer or egress, Free plan limits or a compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -2657,8 +2019,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "bad0cc5c9d94101f8a22ba881e4570ef3dede2c560aaf1bb9dce9c562b3e1488",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "b8903fced5e1940ce05319b5e4b264c7de3b09613cd6a61a8d6248180b9f4fd8",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "no-use-effect",
@@ -2704,7 +2066,7 @@
       "conflict": false,
       "findings": [],
       "digest": "554fa913feb9003a19bf552ce2dd9af885ecbe3dad3abde1c1732e2dcd3815f5",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "optimise-github-actions",
@@ -2740,7 +2102,7 @@
       "conflict": false,
       "findings": [],
       "digest": "3b14110a55be6a196ef805f9d625f4763d798769fac136784feb053de7d499e2",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "positioning-framework",
@@ -2835,7 +2197,7 @@
         }
       ],
       "digest": "e01c605820afdf4218295f6e964cbfa7584bbc1905468531699f9c2ae62932e1",
-      "git_last_commit": "2026-08-05T10:07:51+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "prfaq",
@@ -3074,8 +2436,8 @@
           "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
         }
       ],
-      "digest": "10cf4e089c833bc62d4b6ba9633356878a316b332869bdb85b96f13632e39017",
-      "git_last_commit": "2026-09-26T16:14:32+01:00"
+      "digest": "ad6885d9b8a0272a70851c8f3be368cfdb0e0e3301b5e0b5448c42b41ab11047",
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "prompt-picker",
@@ -3121,8 +2483,8 @@
       "description": "Router for all Remotion skills",
       "status": "warn",
       "errors": 0,
-      "warnings": 3,
-      "notes": 20,
+      "warnings": 5,
+      "notes": 12,
       "claude_features": [],
       "codex_concerns": [],
       "duplicate": false,
@@ -3179,38 +2541,6 @@
         {
           "severity": "info",
           "code": "asset-not-present",
-          "message": "remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/RiverReveal.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/RiverReveal.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/CountryLabel.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/CountryLabel.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/tokens.ts` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/tokens.ts",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/example-Root.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/example-Root.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
           "message": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md: names `assets/CesiumFlythrough.tsx` under the shipped 'assets/' directory, but no such file is present",
           "document": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
           "target": "assets/CesiumFlythrough.tsx",
@@ -3257,36 +2587,22 @@
           "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
         },
         {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/RiverReveal.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/RiverReveal.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
+          "severity": "warn",
+          "code": "absolute-path",
+          "message": "remotion-render/opentimeline.md:187 contains a system absolute path '/Users/me/my-video/out/MyComposition/interview.mp4'",
+          "document": "remotion-render/opentimeline.md",
+          "line": 187,
+          "path": "/Users/me/my-video/out/MyComposition/interview.mp4",
+          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
         },
         {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/CountryLabel.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/CountryLabel.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/tokens.ts` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/tokens.ts",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
-        },
-        {
-          "severity": "info",
-          "code": "asset-not-present",
-          "message": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md: names `assets/example-Root.tsx` under the shipped 'assets/' directory, but no such file is present",
-          "document": "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
-          "target": "assets/example-Root.tsx",
-          "recommendation": "Confirm the skill creates this at run time; otherwise add the file or correct the path."
+          "severity": "warn",
+          "code": "absolute-path",
+          "message": "remotion-render/opentimeline.md:228 contains a system absolute path '/Users/me/my-video/out/MyComposition/music.mp3'",
+          "document": "remotion-render/opentimeline.md",
+          "line": 228,
+          "path": "/Users/me/my-video/out/MyComposition/music.mp3",
+          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
         },
         {
           "severity": "warn",
@@ -3301,9 +2617,9 @@
         {
           "severity": "warn",
           "code": "secret-suspected",
-          "message": "remotion-maps/techniques/mapbox/TECHNIQUE.md:101 looks like a assigned-credential: mapb\u2026 (17 chars, sha256:1ae18e81)",
+          "message": "remotion-maps/techniques/mapbox/TECHNIQUE.md:96 looks like a assigned-credential: mapb\u2026 (17 chars, sha256:1ae18e81)",
           "document": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "line": 101,
+          "line": 96,
           "kind": "assigned-credential",
           "fingerprint": "mapb\u2026 (17 chars, sha256:1ae18e81)",
           "recommendation": "Confirm, then rotate the credential and replace it with an environment lookup."
@@ -3311,16 +2627,16 @@
         {
           "severity": "warn",
           "code": "secret-suspected",
-          "message": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md:101 looks like a assigned-credential: mapb\u2026 (17 chars, sha256:1ae18e81)",
+          "message": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md:96 looks like a assigned-credential: mapb\u2026 (17 chars, sha256:1ae18e81)",
           "document": "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "line": 101,
+          "line": 96,
           "kind": "assigned-credential",
           "fingerprint": "mapb\u2026 (17 chars, sha256:1ae18e81)",
           "recommendation": "Confirm, then rotate the credential and replace it with an environment lookup."
         }
       ],
-      "digest": "543a4d67f79a90a0d67efb9c8ee6ce4988f1f86a16b27aae083f0db7cc830f77",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "8650df28901e70f79873272662baf8a3b1ab5114c7eb46366e71844fd72b243c",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "remotion-video",
@@ -3348,7 +2664,7 @@
         }
       ],
       "digest": "b954427bfcebf5e0d4a67479d1906706e510ec74a2ff4501a7fa2727fa7cebb8",
-      "git_last_commit": "2026-08-05T10:07:51+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "review-animations",
@@ -3375,8 +2691,8 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "90ea7d14732c91192c126a381e1f5e18df69470d755f8df1b19b8ee2d25d254a",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "5c4ff32b4bd6cc07dd088c9745ed6091b06cc1baeb8dee4b194ccd6662f9df01",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "sales-email",
@@ -3569,7 +2885,7 @@
       "conflict": false,
       "findings": [],
       "digest": "3d082cdf1851f0c86f1c26a6add34079a0a78909b16c80296a9b69e6d1ece9e3",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "source-command-verify-supabase",
@@ -3587,7 +2903,7 @@
       "conflict": false,
       "findings": [],
       "digest": "2e31f201e3ba3af68c2de16c79599b196559301fbecc838e366bc33ef726ba77",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "spm-build-analysis",
@@ -3644,8 +2960,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "a92cf954e0389cfdaa7b69a5e40678f58e1c4cc15c837ee24a3b2ae20ad1d2fe",
-      "git_last_commit": "2026-10-31T22:06:52Z"
+      "digest": "6caa3fd782475126e6b01e92bb95ba7c90fdc6f0c99d59b5926173a6ab369373",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "strategy",
@@ -3701,8 +3017,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "977ce2278d5a836a86de78aade008b50397bb94e602505e969618aac69e71ae7",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "f9d2b4482a7a0f864d898c715e15eddc365b03b7e30c97a933c95eb462df3c3b",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "stripe-directory",
@@ -3729,8 +3045,8 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "135e17ba02412ce6afc92feefa9b4d70e1e5ecab9cba6d9cb1378be5c8f9cbee",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "7ae4c0788dcc9e1cb9f3bfcee4e847e386afab51dae03b3de374761bc1eff1dc",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "stripe-docs",
@@ -3785,8 +3101,8 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "1a4c53864ab1be5d07eac0b0eb9fc2bc367cc39472ae7b805c30f12161951f45",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "071ded4379c87ac1f3c68e414037d4da985dd437ae2dcda08a1d3c44e06cf2fe",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "supabase",
@@ -4019,8 +3335,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "1bb4ef9485915c8012302552f5f13be2b3a1df268d66524573328691c860ec8d",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
+      "digest": "86c6c12b5d51aa0272b353dce04df3d9c081a1dee130f790a90362edfe7a460e",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "swift-concurrency-pro",
@@ -4102,7 +3418,7 @@
       "description": "Use when writing, reviewing, or refactoring SwiftUI code for iOS or macOS, including state and `@Observable` data flow, view composition, resizable layouts, safe areas, display scale, performance, lists, environment, localization, animation, Liquid Glass, and API migration. Also use for iPhone Duo, foldable, or large-display layouts (`NavigationSplitView` on large displays, iPhone tab sidebar, two-column reflow, foldable grids, `ArrangementView`, `ReservedRegion`), hinge effects, vertical bars, `@State` initialization or synthesized-property diagnostics, `@ContentBuilder` ambiguity, `reorderable` drag/drop, custom `AsyncImage` `URLSession`, swipe actions outside List, item-bound `alert`/`confirmationDialog`, `ToolbarOverflowMenu`, `AnimatableValues`, Document APIs (`Document`/`DocumentReader`), and Instruments `.trace` capture or analysis.",
       "status": "warn",
       "errors": 0,
-      "warnings": 2,
+      "warnings": 3,
       "notes": 0,
       "claude_features": [],
       "codex_concerns": [],
@@ -4121,15 +3437,24 @@
         {
           "severity": "warn",
           "code": "absolute-path",
-          "message": "references/trace-recording.md:62 contains a system absolute path '/tmp/stop-trace'",
+          "message": "references/trace-analysis.md:43 contains a system absolute path '/tmp/xcode-skills'",
+          "document": "references/trace-analysis.md",
+          "line": 43,
+          "path": "/tmp/xcode-skills",
+          "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
+        },
+        {
+          "severity": "warn",
+          "code": "absolute-path",
+          "message": "references/trace-recording.md:66 contains a system absolute path '/tmp/stop-trace'",
           "document": "references/trace-recording.md",
-          "line": 62,
+          "line": 66,
           "path": "/tmp/stop-trace",
           "recommendation": "Use a path relative to the skill directory, or describe the location instead of hardcoding it."
         }
       ],
-      "digest": "f3b7d0c68cca770cc3215f8e3381252122f37a28bd0f8294f05500670bb61eca",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "93e7aa88b48f6985699b308bdf57f008a2d5aeda2f693ce7ba7d853161f46d1d",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "swiftui-liquid-glass",
@@ -4209,8 +3534,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "8799a7712e6192bab6362176fad871675ef84ba1d97ec2cc16885dcae8383371",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "46ba1afccc1703ec1e72f791f5632b9c8acb5fb47a9fd4d3efae99b51d18b6f0",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "swiftui-ui-patterns",
@@ -4438,15 +3763,15 @@
           "recommendation": "link-skills.sh links the shared '_shared/' directory into both targets so this path still resolves. To make the skill self-contained, inline the shared content or copy it into the skill."
         }
       ],
-      "digest": "4feb03de3c44b9cd26f33e2bbbb2308a1e5b82216810ddaf77de90efe2a505dc",
-      "git_last_commit": "2026-11-08T05:39:58Z"
+      "digest": "476ea72f30dcd43c4ec981d75abbb74efc8b3050602292db605b75480061cb39",
+      "git_last_commit": "2026-12-01T23:51:53Z"
     },
     {
       "name": "typesafe-ai",
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/typesafe-ai",
       "skill_file": "SKILL.md",
-      "description": "Build AI-powered software with TypeSafe: small units of AI intelligence you can use like programming primitives. Its System One models, including Jev, turn natural language and application state into typed judgments and probabilities that code can combine. Use when a feature needs programmable common sense, when brainstorming what AI could make possible in an app, or when an LLM prompt-and-parse step could become a structured decision. Applications include routing, ranking, extraction, verification, and interactive experiences; these are starting points, not the limits. Read live docs and cookbooks to find useful patterns and discover new combinations.",
+      "description": "TypeSafe integration craft for System One models (sometimes called Decision Models) such as Jev, which answer typed questions about text, images, and application state with calibrated probabilities. Use when building, reviewing, or debugging code that calls TypeSafe; when writing its questions or state; when replacing an LLM prompt-and-parse step, keyword matching, or a brittle heuristic with a typed question; or when brainstorming where programmable common sense fits in an app.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -4456,26 +3781,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "9cd84c5e535dec8dec59917c110f9c00b4a61faadb86b432ec7e41051170af12",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
-    },
-    {
-      "name": "upgrade-stripe",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/upgrade-stripe",
-      "skill_file": "SKILL.md",
-      "description": "Guide for upgrading Stripe API versions, webhook endpoints, server-side SDKs, Stripe.js, and mobile SDKs",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 0,
-      "claude_features": [],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [],
-      "digest": "9557ce790f5ca431be170cd3fe01a3566815fba65c7ce47ffd9414af8bff033d",
-      "git_last_commit": "2026-10-22T08:36:34+01:00"
+      "digest": "15e077333436b1e63e526c7c7559202816f4848dabefd3aa3d4c91988fd181b5",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "vercel-composition-patterns",
@@ -4573,8 +3880,8 @@
       "duplicate": false,
       "conflict": false,
       "findings": [],
-      "digest": "a6a44d5498f7e8f68289902f3dedfc6f38ae0cee1e96527c80724cf27f727c2a",
-      "git_last_commit": "2026-09-29T05:02:15+01:00"
+      "digest": "e00cb826cd805a59a39694dc005b3b1264dae306d62e1ddb9df37047e98dda78",
+      "git_last_commit": "2026-12-01T23:51:34Z"
     },
     {
       "name": "webinar-planning",
@@ -4602,35 +3909,7 @@
         }
       ],
       "digest": "29c61150564113e76b9e2cb9751712eac3660adb4f40a3dd09abf889558d993a",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
-    },
-    {
-      "name": "weekly-report",
-      "source": "canonical",
-      "path": "/Users/prashant/Developer/brain/skills/weekly-report",
-      "skill_file": "SKILL.md",
-      "description": "Generate a weekly status report from Linear, Slack, and Notion. Use when the user asks for the weekly work summary; compare it with prior reports, remove duplicates, and save the result to the work Notion database.",
-      "status": "pass",
-      "errors": 0,
-      "warnings": 0,
-      "notes": 1,
-      "claude_features": [
-        "user-invocable"
-      ],
-      "codex_concerns": [],
-      "duplicate": false,
-      "conflict": false,
-      "findings": [
-        {
-          "severity": "info",
-          "code": "claude-only-frontmatter",
-          "message": "frontmatter key 'user-invocable' is Claude-specific. Codex has no /slash invocation registry; the flag is inert.",
-          "feature": "user-invocable",
-          "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
-        }
-      ],
-      "digest": "3bab35d3a6c092036fc4e2c25ba95acbddfa3fc9df2c281e3dc76ef5abd4ddef",
-      "git_last_commit": "2026-09-12T09:18:49+01:00"
+      "git_last_commit": "2026-12-01T23:29:10Z"
     },
     {
       "name": "window-management",
@@ -4655,7 +3934,7 @@
       "source": "canonical",
       "path": "/Users/prashant/Developer/brain/skills/writing",
       "skill_file": "SKILL.md",
-      "description": "Apply the author's writing rules when drafting, revising, or reviewing fiction, non-fiction, product copy, or persuasive copy. Use the relevant context section and references only. For developer release posts, announcements, docs, and postmortems, use technical-writing, which applies these rules underneath its own.",
+      "description": "Apply the author's writing rules when drafting, revising, or reviewing fiction, non-fiction, product copy, or persuasive copy. Use the relevant context section and references only. Also use to remove signs of AI-generated writing from a draft (\"humanize this\", \"make it sound less like AI\"). For developer release posts, announcements, docs, and postmortems, use technical-writing, which applies these rules underneath its own.",
       "status": "pass",
       "errors": 0,
       "warnings": 0,
@@ -4675,8 +3954,8 @@
           "recommendation": "Leave it in place. Codex ignores unknown keys, so no change is needed for compatibility."
         }
       ],
-      "digest": "9b925dfdf7d30bbac07c728670fd024dc43329923cec77e52be1d75495d2dfb0",
-      "git_last_commit": "2026-09-23T12:48:29+01:00"
+      "digest": "e27a95d53b052fc8bf50d91519434406620763632470df5260ca76eca31e59f5",
+      "git_last_commit": "2026-12-01T23:51:53Z"
     },
     {
       "name": "xcode-build-benchmark",
